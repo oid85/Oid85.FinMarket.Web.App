@@ -2,14 +2,14 @@ import React from 'react'
 import { Area, Bar, CartesianGrid, ComposedChart, Legend, Line, LineChart, Tooltip, XAxis, YAxis } from 'recharts';
 import './styles.css'
 
-export const FollowTrendBacktestDiagram = ({series}) => {
+export const FollowTrendEquityDiagram = ({series}) => {
     return (
         <React.Fragment>          
             <div className='follow-trend-diagram'>
             <ComposedChart                                    
                 data={series}
                 height={500}
-                width={930}
+                width={1600}
             >
                 <CartesianGrid />       
                 <XAxis dataKey="date" type="category" allowDuplicatedCategory={false} />                
@@ -23,7 +23,7 @@ export const FollowTrendBacktestDiagram = ({series}) => {
                         key={s.name} 
                         stroke={s.color}
                         fill={s.colorFill}
-                        strokeWidth={1}
+                        strokeWidth={7}
                         dot={false}                        
                         />
                 ))}

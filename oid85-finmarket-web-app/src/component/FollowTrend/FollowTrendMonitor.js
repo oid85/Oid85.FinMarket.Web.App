@@ -3,10 +3,9 @@ import {useDispatch, useSelector} from 'react-redux'
 import { fetchFollowTrendVersion, sagaFollowTrendMonitor } from '../../redux/actions/followTrendActions'
 import Loader from '../Loader/Loader'
 import { EditFollowTrendPortfolioTotalSumModal } from './EditFollowTrendPortfolioTotalSumModal'
-import { FollowTrendBacktestDiagram } from './FollowTrendBacktestDiagram'
+import { FollowTrendEquityDiagram } from './FollowTrendEquityDiagram'
 import { FollowTrendMetric } from './FollowTrendMetric'
 import { FollowTrendPosition } from './FollowTrendPosition'
-import { FollowTrendLineDiagram } from './FollowTrendLineDiagram'
 import { FollowTrendPriceDiagram } from './FollowTrendPriceDiagram'
 import { FollowTrendMessage } from './FollowTrendMessage'
 import { FollowTrendTotalSum } from './FollowTrendTotalSum'
@@ -80,10 +79,10 @@ export const FollowTrendMonitor = () => {
                     ))                        
                 }
                 </div>
-                <div>График цены за 30 периодов</div>
+                <div>График цены</div>
                 <div className='horizontal-container-wrap'>
                 {
-                    followTrendMonitorData.result.priceWithEntryPriceSeries.map((seriesList) => (
+                    followTrendMonitorData.result.priceSeries.map((seriesList) => (
                         <FollowTrendPriceDiagram series={seriesList}/>
                     ))                        
                 }
@@ -91,18 +90,9 @@ export const FollowTrendMonitor = () => {
                 <div>За все время</div>
                 <div className='horizontal-container'>
                     <div className='follow-trend-container'>
-                        <FollowTrendBacktestDiagram series={followTrendMonitorData.result.backtestSeries}/>
-                    </div> 
-                    <div className='follow-trend-container'>
-                        <FollowTrendLineDiagram series={followTrendMonitorData.result.priceDynamicSeries}/>
-                    </div>                                                                               
+                        <FollowTrendEquityDiagram series={followTrendMonitorData.result.equitySeries}/>
+                    </div>                                                                          
                 </div>
-                <div>За последний квартал</div>
-                <div className='horizontal-container'>
-                    <div className='follow-trend-container'>
-                        <FollowTrendBacktestDiagram series={followTrendMonitorData.result.shortBacktestSeries}/>
-                    </div>               
-                </div> 
                 <div>История позиций</div> 
                 <div>
                 {
@@ -119,6 +109,7 @@ export const FollowTrendMonitor = () => {
                                 ))
                             }                      
                             </div>
+                            <div className='follow-trend-weigth-data-ticker follow-trend-weigth-data-cell-border-style'>{dataItem.ticker}</div>
                         </div>
                     ))
                 }
