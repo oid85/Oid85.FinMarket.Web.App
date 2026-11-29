@@ -80,8 +80,8 @@ export const FollowTrendMonitor = () => {
                 </div>
                 <div>График цены</div>
                 <div className='horizontal-container-wrap'>
-                {
-                    followTrendMonitorData.result.priceSeries.map((seriesList) => (
+                {                    
+                    followTrendMonitorData.result.priceSeries.map((seriesList) => (                        
                         <FollowTrendPriceDiagram series={seriesList}/>
                     ))                        
                 }
