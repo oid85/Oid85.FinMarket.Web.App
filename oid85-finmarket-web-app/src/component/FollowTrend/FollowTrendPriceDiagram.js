@@ -43,11 +43,12 @@ export const FollowTrendPriceDiagram = ({series}) => {
                         stroke={series[1].color}
                         fill={series[1].colorFill}
                         strokeWidth={3}
-                        dot={false}
+                        dot={true}
                         />                         
                     :
                     <div></div>
                 }
+                <Tooltip itemSorter={(item) => { return (item.value) * -1 }}/>
             </ComposedChart>
             </div>
         </React.Fragment>                
