@@ -3,6 +3,6 @@
 const controller = 'week-trends'
 
 export const getWeekTrendDeltaFromApi = async () => {
-    return sendAnalyticPostRequest(`${controller}/delta`, {lastWeeksCount: 18})
+    return sendAnalyticPostRequest(`${controller}/delta`, {lastWeeksCount: 10})
 }
 
