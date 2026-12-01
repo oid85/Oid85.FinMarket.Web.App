@@ -42,7 +42,7 @@ export const FollowTrendPriceDiagram = ({series}) => {
                         key={series[1].name} 
                         stroke={series[1].color}
                         fill={series[1].colorFill}
-                        strokeWidth={3}
+                        strokeWidth={2}
                         dot={true}
                         />                         
                     :

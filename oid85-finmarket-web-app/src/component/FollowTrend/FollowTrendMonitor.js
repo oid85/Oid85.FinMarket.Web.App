@@ -79,7 +79,7 @@ export const FollowTrendMonitor = () => {
                     ))                        
                 }
                 </div>
-                <div>Графики цен за 3 месяца</div>
+                <div>Графики цен за 6 месяцев</div>
                 <div className='horizontal-container-wrap'>
                 {                    
                     followTrendMonitorData.result.priceSeries.map((seriesList) => (                        
