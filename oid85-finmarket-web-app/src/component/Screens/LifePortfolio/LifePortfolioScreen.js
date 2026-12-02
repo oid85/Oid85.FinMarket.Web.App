@@ -19,10 +19,10 @@ export const LifePortfolioScreen = () => {
             <Tabs>
                 <TabList>
                 <Tab title='Суперпортфель'>Суперпортфель</Tab>
-                <Tab title='Облигации'>Облигации</Tab>
-                <Tab title='Акции'>Акции</Tab>                
-                <Tab title='Корзина ETF'>Корзина ETF</Tab>
-                <Tab title='3 ETF'>3 ETF</Tab>
+                <Tab title='Облигации Колесо (Т)'>Облигации Колесо (Т)</Tab>
+                <Tab title='Акции Баланс (А)'>Акции Баланс (А)</Tab>                
+                <Tab title='ETF Баланс (Т)'>ETF Баланс (Т)</Tab>
+                <Tab title='ETF Баланс (Ф)'>ETF Баланс (Ф)</Tab>
                 </TabList>
                 <TabPanel>
                     <LifeSuperPortfolioScreen />
