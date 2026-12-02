@@ -23,7 +23,7 @@ export const FollowTrendEquityDiagram = ({series}) => {
                         key={s.name} 
                         stroke={s.color}
                         fill={s.colorFill}
-                        strokeWidth={7}
+                        strokeWidth={10}
                         dot={false}                        
                         />
                 ))}
