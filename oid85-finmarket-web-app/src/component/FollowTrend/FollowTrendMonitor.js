@@ -14,9 +14,9 @@ import './styles.css'
 export const FollowTrendMonitor = () => {
     
     const strategyVersions = [
-        'FutureWeekUltimateSmoother',        
-        'ShareWeekUltimateSmoother', 
+        'ShareWeekUltimateSmoother',
         'EtfWeekUltimateSmoother',
+        'FutureWeekUltimateSmoother',
         'WeekUltimateSmoother'
     ]
 
