@@ -4,6 +4,13 @@
     flex-direction: row;    
 }
 
+.horizontal-container-wrap {
+    flex: 1;
+    display: flex;
+    flex-direction: row;  
+    flex-wrap: wrap;  
+}
+
 .vertical-container {
     flex: 1;
     display: flex;
@@ -26,8 +33,7 @@
 }
 
 .life-portfolio-container {     
-    padding: 1px;     
-    font-size: 14px; 
+    font-size: 10px; 
 }
 
 .life-portfolio-number {
@@ -43,6 +49,31 @@
 .life-portfolio-name {
     padding: 1px;
     width: 240px;
+}
+
+.life-portfolio-emitent-name {
+    padding: 1px;
+    width: 200px;
+}
+
+.life-portfolio-emitent-rating {
+    padding: 1px;
+    width: 200px;
+}
+
+.life-portfolio-bond-name {
+    padding: 1px;
+    width: 160px;
+}
+
+.life-portfolio-bond-size {
+    padding: 1px;
+    width: 160px;
+}
+
+.life-portfolio-bond-cost {
+    padding: 1px;
+    width: 160px;
 }
 
 .life-portfolio-description {

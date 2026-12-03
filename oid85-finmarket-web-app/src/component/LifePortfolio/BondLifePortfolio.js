@@ -54,53 +54,22 @@ export const BondLifePortfolio = () => {
                     </div>               
                 </div>                      
                 <div>Состав</div>
-                <div className='horizontal-container'>
-                    <div className='life-portfolio-border-style life-portfolio-number'>№</div>
-                    <div className='life-portfolio-border-style life-portfolio-ticker'>Тикер</div>
-                    <div className='life-portfolio-border-style life-portfolio-name'>Наименование</div>
-                    <div className='life-portfolio-border-style life-portfolio-price'>Цена, руб.</div>
-                    <div className='life-portfolio-border-style life-portfolio-rating'>Рейт.</div>
-                    <div className='life-portfolio-border-style life-portfolio-percent'>
-                        <div>Доля (расч.), %</div>
-                        <div className='sort-button-container'>
-                            <button className='btn btn-outline-dark sort-button'
-                                onClick={() => {
-                                    dispatch(fetchOrderField('Percent'))
-                                    dispatch(sagaBondLifePortfolioPositionList())
-                                }}><div className='sort-button-text'>Сорт.</div></button>
-                        </div>
-                    </div>
-                    <div className='life-portfolio-border-style life-portfolio-delta-percent-text'>
-                        <div>Изм., %</div>
-                        <div className='sort-button-container'>
-                            <button className='btn btn-outline-dark sort-button'
-                                onClick={() => {
-                                    dispatch(fetchOrderField('DeltaPercent'))
-                                    dispatch(sagaBondLifePortfolioPositionList())
-                                }}><div className='sort-button-text'>Сорт.</div></button>
-                        </div>                        
-                    </div>                     
-                    <div className='life-portfolio-border-style life-portfolio-recommendation'>Рекоменд.</div>
-                    <div className='life-portfolio-border-style life-portfolio-size'>Кол-во (расч.), шт</div>
-                    <div className='life-portfolio-border-style life-portfolio-life-size'>Кол-во (реал.), шт</div>
-                    <div className='life-portfolio-border-style life-portfolio-delta-text'>Изм., шт</div>
-                    <div className='life-portfolio-border-style life-portfolio-cost'>Стоимость (расч.), руб</div>
-                </div>
                 {
-                    portfolioData.result.portfolioPositions.map((portfolioPosition) => (
-                        <div className='horizontal-container'>
-                            <div className='life-portfolio-border-style life-portfolio-number' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.number}</div>                            
-                            <div className='life-portfolio-border-style life-portfolio-ticker' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.ticker}</div>
-                            <div className='life-portfolio-border-style life-portfolio-name' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.name}</div>  
-                            <div className='life-portfolio-border-style life-portfolio-price' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.price)} руб`}</div>                            
-                            <div className='life-portfolio-border-style life-portfolio-rating' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.rating}</div>  
-                            <div className='life-portfolio-border-style life-portfolio-percent' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.percent)} %`}</div>  
-                            <div className='life-portfolio-border-style life-portfolio-delta-percent-text' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.deltaPercentText}</div>                              
-                            <div className='life-portfolio-border-style life-portfolio-recommendation' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.recommendation}</div>  
-                            <div className='life-portfolio-border-style life-portfolio-size' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.size)} шт`}</div>  
-                            <div className='life-portfolio-border-style life-portfolio-life-size' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.lifeSize)} шт`}</div>  
-                            <div className='life-portfolio-border-style life-portfolio-delta-text' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.deltaText}</div>  
-                            <div className='life-portfolio-border-style life-portfolio-cost' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.cost)} руб`}</div>  
+                    portfolioData.result.emitentPositions.map((emitentPosition) => (
+                        <div className='horizontal-container life-portfolio-container'>
+                            <div className='life-portfolio-border-style'>
+                            <div className='life-portfolio-emitent-name' style={{backgroundColor: emitentPosition.colorFill}}>{emitentPosition.emitentName}</div>                                   
+                            <div className='life-portfolio-emitent-rating' style={{backgroundColor: emitentPosition.colorFill}}>{emitentPosition.rating}</div>                                   
+                            </div>                                                        
+                            {
+                                emitentPosition.bondPositions.map((bondPosition) => (
+                                    <div className='life-portfolio-border-style'>
+                                        <div className='life-portfolio-bond-name' style={{backgroundColor: bondPosition.colorFill}}>{bondPosition.name}</div>
+                                        <div className='life-portfolio-bond-size' style={{backgroundColor: bondPosition.colorFill}}>{`${formatNumber(bondPosition.lifeSize)} шт.`}</div>                                    
+                                        <div className='life-portfolio-bond-cost' style={{backgroundColor: bondPosition.colorFill}}>{`${formatNumber(bondPosition.lifeCost)} руб.`}</div>                                    
+                                    </div>
+                                ))
+                            }                     
                         </div>
                     ))
                 }
