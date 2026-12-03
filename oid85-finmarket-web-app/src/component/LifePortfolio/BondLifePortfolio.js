@@ -57,16 +57,18 @@ export const BondLifePortfolio = () => {
                 {
                     portfolioData.result.emitentPositions.map((emitentPosition) => (
                         <div className='horizontal-container life-portfolio-container'>
-                            <div className='life-portfolio-border-style'>
-                            <div className='life-portfolio-emitent-name' style={{backgroundColor: emitentPosition.colorFill}}>{emitentPosition.emitentName}</div>                                   
-                            <div className='life-portfolio-emitent-rating' style={{backgroundColor: emitentPosition.colorFill}}>{emitentPosition.rating}</div>                                   
+                            <div className='life-portfolio-border-style' style={{backgroundColor: emitentPosition.colorFill}}>
+                            <div className='life-portfolio-emitent-name'>{emitentPosition.emitentName}</div>                                   
+                            <div className='life-portfolio-emitent-name'>{emitentPosition.rating}</div>                                   
+                            <div className='life-portfolio-emitent-name'>{`${formatNumber(emitentPosition.lifePercent)} %`}</div>                                   
+                            <div className='life-portfolio-emitent-name'>{`${formatNumber(emitentPosition.lifeCost)} руб.`}</div>                                   
                             </div>                                                        
                             {
                                 emitentPosition.bondPositions.map((bondPosition) => (
-                                    <div className='life-portfolio-border-style'>
-                                        <div className='life-portfolio-bond-name' style={{backgroundColor: bondPosition.colorFill}}>{bondPosition.name}</div>
-                                        <div className='life-portfolio-bond-size' style={{backgroundColor: bondPosition.colorFill}}>{`${formatNumber(bondPosition.lifeSize)} шт.`}</div>                                    
-                                        <div className='life-portfolio-bond-cost' style={{backgroundColor: bondPosition.colorFill}}>{`${formatNumber(bondPosition.lifeCost)} руб.`}</div>                                    
+                                    <div className='life-portfolio-border-style' style={{backgroundColor: bondPosition.colorFill}}>
+                                        <div className='life-portfolio-bond-name'>{bondPosition.name}</div>
+                                        <div className='life-portfolio-bond-name'>{`${formatNumber(bondPosition.lifeSize)} шт.`}</div>                                    
+                                        <div className='life-portfolio-bond-name'>{`${formatNumber(bondPosition.lifeCost)} руб.`}</div>                                    
                                     </div>
                                 ))
                             }                     
