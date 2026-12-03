@@ -8,8 +8,8 @@ export const FollowTrendPriceDiagram = ({series}) => {
             <div className='follow-trend-diagram'>            
             <ComposedChart                                    
                 data={series}
-                height={200}
-                width={300}
+                height={300}
+                width={450}
             >        
                 <XAxis hide={true} dataKey="date" type="category" allowDuplicatedCategory={false} />         
                 <YAxis hide={true} domain={['auto', 'auto']}/>
