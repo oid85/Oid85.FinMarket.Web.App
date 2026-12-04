@@ -2,6 +2,8 @@ import {call, put, select, takeEvery} from 'redux-saga/effects'
 import {
     fetchBondLifePortfolioPositionList,
     fetchShareLifePortfolioPositionList,
+    fetchShareMomentumLifePortfolioPositionList,
+    fetchShareFollowTrendLifePortfolioPositionList,
     fetchThreeEtfLifePortfolioPositionList,
     fetchSevenEtfLifePortfolioPositionList,
     fetchLifeSuperPortfolio,
@@ -10,6 +12,8 @@ import {
 import {
     SAGA_BOND_LIFE_PORTFOLIO_POSITION_LIST,
     SAGA_SHARE_LIFE_PORTFOLIO_POSITION_LIST,
+    SAGA_SHARE_MOMENTUM_LIFE_PORTFOLIO_POSITION_LIST,
+    SAGA_SHARE_FOLLOW_TREND_LIFE_PORTFOLIO_POSITION_LIST,
     SAGA_THREE_ETF_LIFE_PORTFOLIO_POSITION_LIST,
     SAGA_SEVEN_ETF_LIFE_PORTFOLIO_POSITION_LIST,
     SAGA_LIFE_SUPER_PORTFOLIO,
@@ -18,6 +22,8 @@ import {
 import {
     getBondLifePortfolioPositionListFromApi,
     getShareLifePortfolioPositionListFromApi,
+    getShareMomentumLifePortfolioPositionListFromApi,
+    getShareFollowTrendLifePortfolioPositionListFromApi,
     getThreeEtfLifePortfolioPositionListFromApi,
     getSevenEtfLifePortfolioPositionListFromApi,
     getLifeSuperPortfolioFromApi,
@@ -31,6 +37,8 @@ const currentOrderField = (state) => state.order.orderField
 export function* sagaWatcherPortfolio() {
     yield takeEvery(SAGA_BOND_LIFE_PORTFOLIO_POSITION_LIST, sagaWorkerBondLifePortfolioPositionList)
     yield takeEvery(SAGA_SHARE_LIFE_PORTFOLIO_POSITION_LIST, sagaWorkerShareLifePortfolioPositionList)
+    yield takeEvery(SAGA_SHARE_MOMENTUM_LIFE_PORTFOLIO_POSITION_LIST, sagaWorkerShareMomentumLifePortfolioPositionList)
+    yield takeEvery(SAGA_SHARE_FOLLOW_TREND_LIFE_PORTFOLIO_POSITION_LIST, sagaWorkerShareFollowTrendLifePortfolioPositionList)
     yield takeEvery(SAGA_THREE_ETF_LIFE_PORTFOLIO_POSITION_LIST, sagaWorkerThreeEtfLifePortfolioPositionList)
     yield takeEvery(SAGA_SEVEN_ETF_LIFE_PORTFOLIO_POSITION_LIST, sagaWorkerSevenEtfLifePortfolioPositionList)
     yield takeEvery(SAGA_LIFE_SUPER_PORTFOLIO, sagaWorkerLifeSuperPortfolio)
@@ -47,6 +55,18 @@ function* sagaWorkerShareLifePortfolioPositionList() {
     let orderField = yield select(currentOrderField)
     let result = yield call(getShareLifePortfolioPositionListFromApi, orderField)    
     yield put(fetchShareLifePortfolioPositionList(result))
+}
+
+function* sagaWorkerShareMomentumLifePortfolioPositionList() {
+    let orderField = yield select(currentOrderField)
+    let result = yield call(getShareMomentumLifePortfolioPositionListFromApi, orderField)    
+    yield put(fetchShareMomentumLifePortfolioPositionList(result))
+}
+
+function* sagaWorkerShareFollowTrendLifePortfolioPositionList() {
+    let orderField = yield select(currentOrderField)
+    let result = yield call(getShareFollowTrendLifePortfolioPositionListFromApi, orderField)    
+    yield put(fetchShareFollowTrendLifePortfolioPositionList(result))
 }
 
 function* sagaWorkerThreeEtfLifePortfolioPositionList() {

@@ -8,6 +8,14 @@ export const getShareLifePortfolioPositionListFromApi = async (orderField) => {
     return sendAnalyticPostRequest('share-life-portfolio/position/list', {orderField})
 }
 
+export const getShareMomentumLifePortfolioPositionListFromApi = async (orderField) => {
+    return sendAnalyticPostRequest('share-momentum-life-portfolio/position/list', {orderField})
+}
+
+export const getShareFollowTrendLifePortfolioPositionListFromApi = async (orderField) => {
+    return sendAnalyticPostRequest('share-follow-trend-life-portfolio/position/list', {orderField})
+}
+
 export const getThreeEtfLifePortfolioPositionListFromApi = async (orderField) => {
     return sendAnalyticPostRequest('three-etf-life-portfolio/position/list', {orderField})
 }

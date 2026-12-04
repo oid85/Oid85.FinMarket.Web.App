@@ -113,15 +113,7 @@ export const FollowTrendMonitor = () => {
                         </div>
                     ))
                 }
-                </div>                              
-                <div>Сообщения</div>
-                <div>
-                {
-                    followTrendMonitorData.result.messages.map((message) => (
-                        <FollowTrendMessage message={message}/>     
-                    ))                        
-                }
-                </div>                                           
+                </div>
             </div>
         }
         <EditFollowTrendPortfolioTotalSumModal />
