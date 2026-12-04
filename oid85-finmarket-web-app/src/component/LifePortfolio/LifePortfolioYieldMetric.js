@@ -14,13 +14,17 @@ const GetValue = (value, eunit) => {
     return `${value} ${eunit}`
 }
 
+const formatNumber = (num) => {
+    return new Intl.NumberFormat('ru-RU').format(num);
+  };
+
 export const LifePortfolioYieldMetric = ({title, text, yieldRub, yieldPercent}) => {
     return (
         <React.Fragment>          
             <div title={title} className='life-portfolio-metric border-style' style={{backgroundColor: GetColor(yieldRub)}}>
                 <div className='life-portfolio-container life-portfolio-metric-description'>{text}</div>
-                <div className='life-portfolio-container life-portfolio-metric-value'>{GetValue(yieldRub, 'руб.')}</div>
-                <div className='life-portfolio-container life-portfolio-metric-value'>{GetValue(yieldPercent, '%')}</div>
+                <div className='life-portfolio-container life-portfolio-metric-value'>{`${formatNumber(yieldRub)} руб.`}</div>
+                <div className='life-portfolio-container life-portfolio-metric-value'>{`${formatNumber(yieldPercent)} %`}</div>
             </div> 
         </React.Fragment>                
     )
