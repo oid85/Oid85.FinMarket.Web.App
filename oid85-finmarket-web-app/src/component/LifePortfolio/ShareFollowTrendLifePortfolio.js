@@ -64,44 +64,9 @@ export const ShareFollowTrendLifePortfolio = () => {
                     <div className='life-portfolio-border-style' style={{width: 26}}></div>
                     <div className='life-portfolio-border-style life-portfolio-ticker'>Тикер</div>
                     <div className='life-portfolio-border-style life-portfolio-name'>Наименование</div> 
-                    <div className='life-portfolio-border-style life-portfolio-sector'>Сектор</div> 
-                    <div className='life-portfolio-border-style life-portfolio-price'>Цена, руб.</div>
-                    <div className='life-portfolio-border-style life-portfolio-yield'>
-                        <div>Див. доход., %</div>
-                        <div className='sort-button-container'>
-                            <button className='btn btn-outline-dark sort-button'
-                                onClick={() => {
-                                    dispatch(fetchOrderField('Yield'))
-                                    dispatch(sagaShareFollowTrendLifePortfolioPositionList())
-                                }}><div className='sort-button-text'>Сорт.</div></button>
-                        </div>
-                    </div>                   
-                    <div className='life-portfolio-border-style life-portfolio-percent'>
-                        <div>Доля (расч.), %</div>
-                        <div className='sort-button-container'>
-                            <button className='btn btn-outline-dark sort-button'
-                                onClick={() => {
-                                    dispatch(fetchOrderField('Percent'))
-                                    dispatch(sagaShareFollowTrendLifePortfolioPositionList())
-                                }}><div className='sort-button-text'>Сорт.</div></button>
-                        </div>
-                    </div>
-                    <div className='life-portfolio-border-style life-portfolio-delta-percent-text'>
-                        <div>Изм., %</div>
-                        <div className='sort-button-container'>
-                            <button className='btn btn-outline-dark sort-button'
-                                onClick={() => {
-                                    dispatch(fetchOrderField('DeltaPercent'))
-                                    dispatch(sagaShareFollowTrendLifePortfolioPositionList())
-                                }}><div className='sort-button-text'>Сорт.</div></button>
-                        </div>                        
-                    </div>    
-                    <div className='life-portfolio-border-style life-portfolio-month-delta'>Мес. изм., %</div>                 
-                    <div className='life-portfolio-border-style life-portfolio-recommendation'>Рекоменд.</div>
-                    <div className='life-portfolio-border-style life-portfolio-size'>Кол-во (расч.), шт</div>
+                    <div className='life-portfolio-border-style life-portfolio-price'>Цена, руб.</div>                     
                     <div className='life-portfolio-border-style life-portfolio-life-size'>Кол-во (реал.), шт</div>
-                    <div className='life-portfolio-border-style life-portfolio-delta-text'>Изм., шт</div>
-                    <div className='life-portfolio-border-style life-portfolio-cost'>Стоимость (расч.), руб</div>
+                    <div className='life-portfolio-border-style life-portfolio-cost'>Стоимость (реал.), руб</div>
                 </div>
                 {
                     portfolioData.result.portfolioPositions.map((portfolioPosition) => (
@@ -109,17 +74,9 @@ export const ShareFollowTrendLifePortfolio = () => {
                             <div className='life-portfolio-border-style life-portfolio-number' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.number}</div>
                             <div className='life-portfolio-border-style'><Ticker value={portfolioPosition.ticker} width={24} height={24} /></div>
                             <div className='life-portfolio-border-style life-portfolio-ticker' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.ticker}</div>                            
-                            <div className='life-portfolio-border-style life-portfolio-name' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.name}</div>    
-                            <div className='life-portfolio-border-style life-portfolio-sector' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.sector}</div>    
-                            <div className='life-portfolio-border-style life-portfolio-price' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.price)} руб`}</div>
-                            <div className='life-portfolio-border-style life-portfolio-yield' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.yield)} %`}</div>                                                        
-                            <div className='life-portfolio-border-style life-portfolio-percent' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.percent)} %`}</div>  
-                            <div className='life-portfolio-border-style life-portfolio-delta-percent-text' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.deltaPercentText}</div>                              
-                            <div className='life-portfolio-border-style life-portfolio-month-delta' style={{backgroundColor: portfolioPosition.colorFill, color: textColor(portfolioPosition.monthDeltaPercent)}}>{`${formatNumber(portfolioPosition.monthDeltaPercent)} %`}</div>  
-                            <div className='life-portfolio-border-style life-portfolio-recommendation' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.recommendation}</div>  
-                            <div className='life-portfolio-border-style life-portfolio-size' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.size)} шт`}</div>  
+                            <div className='life-portfolio-border-style life-portfolio-name' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.name}</div>        
+                            <div className='life-portfolio-border-style life-portfolio-price' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.price)} руб`}</div>                                                                       
                             <div className='life-portfolio-border-style life-portfolio-life-size' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.lifeSize)} шт`}</div>  
-                            <div className='life-portfolio-border-style life-portfolio-delta-text' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.deltaText}</div>  
                             <div className='life-portfolio-border-style life-portfolio-cost' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.cost)} руб`}</div>  
                         </div>
                     ))
