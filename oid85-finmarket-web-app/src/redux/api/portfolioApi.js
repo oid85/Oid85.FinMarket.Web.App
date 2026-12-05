@@ -16,6 +16,10 @@ export const getShareFollowTrendLifePortfolioPositionListFromApi = async (orderF
     return sendAnalyticPostRequest('share-follow-trend-life-portfolio/position/list', {orderField})
 }
 
+export const getEtfFollowTrendLifePortfolioPositionListFromApi = async (orderField) => {
+    return sendAnalyticPostRequest('etf-follow-trend-life-portfolio/position/list', {orderField})
+}
+
 export const getThreeEtfLifePortfolioPositionListFromApi = async (orderField) => {
     return sendAnalyticPostRequest('three-etf-life-portfolio/position/list', {orderField})
 }

@@ -8,6 +8,7 @@ import { ShareLifePortfolioScreen } from './ShareLifePortfolioScreen'
 import { ShareMomentumLifePortfolioScreen } from './ShareMomentumLifePortfolioScreen'
 import { ShareFollowTrendLifePortfolioScreen } from './ShareFollowTrendLifePortfolioScreen'
 import { BondLifePortfolioScreen } from './BondLifePortfolioScreen'
+import { EtfFollowTrendLifePortfolioScreen } from './EtfFollowTrendLifePortfolioScreen'
 import { SevenEtfLifePortfolioScreen } from './SevenEtfLifePortfolioScreen'
 import { ThreeEtfLifePortfolioScreen } from './ThreeEtfLifePortfolioScreen'
 import { LifeSuperPortfolioScreen } from './LifeSuperPortfolioScreen'
@@ -25,6 +26,7 @@ export const LifePortfolioScreen = () => {
                 <Tab title='Акции Баланс (А)'>Акции Баланс (А)</Tab>
                 <Tab title='Акции Моментум (Ф)'>Акции Моментум (Ф)</Tab>
                 <Tab title='Акции Тренд (Ф)'>Акции Тренд (Ф)</Tab>
+                <Tab title='ETF Тренд (Т)'>ETF Тренд (Т)</Tab>
                 <Tab title='ETF Баланс (Т)'>ETF Баланс (Т)</Tab>
                 <Tab title='ETF Баланс (Ф)'>ETF Баланс (Ф)</Tab>
                 </TabList>
@@ -42,7 +44,10 @@ export const LifePortfolioScreen = () => {
                 </TabPanel>  
                 <TabPanel>
                     <ShareFollowTrendLifePortfolioScreen />
-                </TabPanel>                                  
+                </TabPanel>    
+                <TabPanel>
+                    <EtfFollowTrendLifePortfolioScreen />
+                </TabPanel>                                               
                 <TabPanel>
                     <SevenEtfLifePortfolioScreen />
                 </TabPanel> 

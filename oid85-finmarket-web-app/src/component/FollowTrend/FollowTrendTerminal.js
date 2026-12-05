@@ -18,7 +18,11 @@ import { FollowTrendTerminalTaskSyncStop } from './FollowTrendTerminalTaskSyncSt
 
 export const FollowTrendTerminal = () => {
     
-    const strategyVersions = ['ShareWeekUltimateSmoother']
+    const strategyVersions = [
+        'ShareWeekUltimateSmoother', 
+        'EtfWeekUltimateSmoother'
+    ]
+    
     const dispatch = useDispatch()
     const loading = useSelector(state => state.app.loading)
     const followTrendTerminalData = useSelector(state => state.followTrend.followTrendTerminalData)

@@ -3,6 +3,7 @@ import {
     SAGA_SHARE_LIFE_PORTFOLIO_POSITION_LIST,
     SAGA_SHARE_MOMENTUM_LIFE_PORTFOLIO_POSITION_LIST,
     SAGA_SHARE_FOLLOW_TREND_LIFE_PORTFOLIO_POSITION_LIST,
+    SAGA_ETF_FOLLOW_TREND_LIFE_PORTFOLIO_POSITION_LIST,
     SAGA_THREE_ETF_LIFE_PORTFOLIO_POSITION_LIST,
     SAGA_SEVEN_ETF_LIFE_PORTFOLIO_POSITION_LIST,
     SAGA_LIFE_SUPER_PORTFOLIO,
@@ -12,6 +13,7 @@ import {
     FETCH_SHARE_LIFE_PORTFOLIO_POSITION_LIST,
     FETCH_SHARE_MOMENTUM_LIFE_PORTFOLIO_POSITION_LIST,
     FETCH_SHARE_FOLLOW_TREND_LIFE_PORTFOLIO_POSITION_LIST,
+    FETCH_ETF_FOLLOW_TREND_LIFE_PORTFOLIO_POSITION_LIST,
     FETCH_THREE_ETF_LIFE_PORTFOLIO_POSITION_LIST,
     FETCH_SEVEN_ETF_LIFE_PORTFOLIO_POSITION_LIST,
     FETCH_LIFE_SUPER_PORTFOLIO,
@@ -27,6 +29,7 @@ export const sagaBondLifePortfolioPositionList             = () => { return { ty
 export const sagaShareLifePortfolioPositionList            = () => { return { type: SAGA_SHARE_LIFE_PORTFOLIO_POSITION_LIST }}
 export const sagaShareMomentumLifePortfolioPositionList    = () => { return { type: SAGA_SHARE_MOMENTUM_LIFE_PORTFOLIO_POSITION_LIST }}
 export const sagaShareFollowTrendLifePortfolioPositionList = () => { return { type: SAGA_SHARE_FOLLOW_TREND_LIFE_PORTFOLIO_POSITION_LIST }}
+export const sagaEtfFollowTrendLifePortfolioPositionList   = () => { return { type: SAGA_ETF_FOLLOW_TREND_LIFE_PORTFOLIO_POSITION_LIST }}
 export const sagaThreeEtfLifePortfolioPositionList         = () => { return { type: SAGA_THREE_ETF_LIFE_PORTFOLIO_POSITION_LIST }}
 export const sagaSevenEtfLifePortfolioPositionList         = () => { return { type: SAGA_SEVEN_ETF_LIFE_PORTFOLIO_POSITION_LIST }}
 export const sagaLifeSuperPortfolio                        = () => { return { type: SAGA_LIFE_SUPER_PORTFOLIO }}
@@ -36,6 +39,7 @@ export const fetchBondLifePortfolioPositionList             = (data) => { return
 export const fetchShareLifePortfolioPositionList            = (data) => { return { type: FETCH_SHARE_LIFE_PORTFOLIO_POSITION_LIST, payload: data }}
 export const fetchShareMomentumLifePortfolioPositionList    = (data) => { return { type: FETCH_SHARE_MOMENTUM_LIFE_PORTFOLIO_POSITION_LIST, payload: data }}
 export const fetchShareFollowTrendLifePortfolioPositionList = (data) => { return { type: FETCH_SHARE_FOLLOW_TREND_LIFE_PORTFOLIO_POSITION_LIST, payload: data }}
+export const fetchEtfFollowTrendLifePortfolioPositionList   = (data) => { return { type: FETCH_ETF_FOLLOW_TREND_LIFE_PORTFOLIO_POSITION_LIST, payload: data }}
 export const fetchThreeEtfLifePortfolioPositionList         = (data) => { return { type: FETCH_THREE_ETF_LIFE_PORTFOLIO_POSITION_LIST, payload: data }}
 export const fetchSevenEtfLifePortfolioPositionList         = (data) => { return { type: FETCH_SEVEN_ETF_LIFE_PORTFOLIO_POSITION_LIST, payload: data }}
 export const fetchLifeSuperPortfolio                        = (data) => { return { type: FETCH_LIFE_SUPER_PORTFOLIO, payload: data }}
