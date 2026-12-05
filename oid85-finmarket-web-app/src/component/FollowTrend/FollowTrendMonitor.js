@@ -87,7 +87,7 @@ export const FollowTrendMonitor = () => {
                     ))                        
                 }
                 </div>                
-                <div>За все время</div>
+                <div>Капитал</div>
                 <div className='horizontal-container'>
                     <div className='follow-trend-container'>
                         <FollowTrendEquityDiagram series={followTrendMonitorData.result.equitySeries}/>

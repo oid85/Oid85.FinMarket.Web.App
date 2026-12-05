@@ -9,7 +9,7 @@ export const FollowTrendEquityDiagram = ({series}) => {
             <ComposedChart                                    
                 data={series}
                 height={500}
-                width={1640}
+                width={1800}
             >
                 <CartesianGrid />       
                 <XAxis dataKey="date" type="category" allowDuplicatedCategory={false} />                
