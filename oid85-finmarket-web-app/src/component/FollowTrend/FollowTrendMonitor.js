@@ -103,7 +103,7 @@ export const FollowTrendMonitor = () => {
                             {
                                 dataItem.positionWeightItems.map((weightItem) => (
                                     <div 
-                                        title={`${weightItem.date} ${dataItem.ticker} ${weightItem.weight}`}
+                                        title={`${weightItem.date} ${dataItem.ticker} Weight ${weightItem.weight} Delta ${weightItem.delta}`}
                                         className='follow-trend-weigth-data-cell follow-trend-weigth-data-cell-border-style' 
                                         style={{backgroundColor: weightItem.colorFill}}></div>
                                 ))
