@@ -5,7 +5,8 @@ import './styles.css'
 export const FollowTrendPriceDiagram = ({series}) => {    
     return (
         <React.Fragment>          
-            <div className='follow-trend-diagram'>            
+            <div className='follow-trend-diagram'> 
+            <div>{series[0].name}</div>           
             <ComposedChart                                    
                 data={series}
                 height={300}
@@ -40,7 +41,7 @@ export const FollowTrendPriceDiagram = ({series}) => {
                         data={series[1].data} 
                         name={series[1].name} 
                         key={series[1].name} 
-                        stroke={series[1].color}
+                        stroke={series[1].color}                        
                         fill={series[1].colorFill}
                         strokeWidth={2}
                         dot={true}
@@ -48,7 +49,6 @@ export const FollowTrendPriceDiagram = ({series}) => {
                     :
                     <div></div>
                 }
-                <Tooltip itemSorter={(item) => { return (item.value) * -1 }}/>
             </ComposedChart>
             </div>
         </React.Fragment>                
