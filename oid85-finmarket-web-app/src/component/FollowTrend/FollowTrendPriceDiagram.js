@@ -6,7 +6,7 @@ export const FollowTrendPriceDiagram = ({series}) => {
     return (
         <React.Fragment>          
             <div className='follow-trend-diagram'> 
-            <div>{series[0].name}</div>           
+            <div>{series[1].name}</div>           
             <ComposedChart                                    
                 data={series}
                 height={300}
