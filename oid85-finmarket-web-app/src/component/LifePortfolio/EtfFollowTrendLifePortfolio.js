@@ -19,7 +19,7 @@ export const EtfFollowTrendLifePortfolio = () => {
     
     const dispatch = useDispatch()
     const loading = useSelector(state => state.app.loading)
-    const portfolioData = useSelector(state => state.portfolio.EtfFollowTrendLifePortfolioPositionListData)    
+    const portfolioData = useSelector(state => state.portfolio.etfFollowTrendLifePortfolioPositionListData)    
 
     useEffect(() => {
         dispatch(sagaEtfFollowTrendLifePortfolioPositionList())
@@ -46,6 +46,7 @@ export const EtfFollowTrendLifePortfolio = () => {
                 <div>
                     <div className='horizontal-container'>
                         <LifePortfolioTotalSum title={"Сумма портфеля"} text={"Сумма портфеля"} value={portfolioData.result.totalSum} eunit={"руб."} />                        
+                        <LifePortfolioTotalSum title={"Деньги"} text={"Деньги"} value={portfolioData.result.money} eunit={"руб."} />
                         <LifePortfolioYieldMetric title={"Год"} text={"Год"} yieldRub={portfolioData.result.moneyStatistics.yearYield} yieldPercent={portfolioData.result.moneyStatistics.yearYieldPercent} />
                         <LifePortfolioYieldMetric title={"Квартал"} text={"Квартал"} yieldRub={portfolioData.result.moneyStatistics.monthYield} yieldPercent={portfolioData.result.moneyStatistics.monthYieldPercent} />
                         <LifePortfolioYieldMetric title={"Месяц"} text={"Месяц"} yieldRub={portfolioData.result.moneyStatistics.quarterYield} yieldPercent={portfolioData.result.moneyStatistics.quarterYieldPercent} />                        

@@ -3,6 +3,7 @@ import {
     FETCH_SHARE_LIFE_PORTFOLIO_POSITION_LIST,
     FETCH_SHARE_MOMENTUM_LIFE_PORTFOLIO_POSITION_LIST,
     FETCH_SHARE_FOLLOW_TREND_LIFE_PORTFOLIO_POSITION_LIST,
+    FETCH_ETF_FOLLOW_TREND_LIFE_PORTFOLIO_POSITION_LIST,
     FETCH_THREE_ETF_LIFE_PORTFOLIO_POSITION_LIST,
     FETCH_SEVEN_ETF_LIFE_PORTFOLIO_POSITION_LIST,
     FETCH_LIFE_SUPER_PORTFOLIO,
@@ -19,6 +20,7 @@ const initialState = {
     shareLifePortfolioPositionListData: {},
     shareMomentumLifePortfolioPositionListData: {},
     shareFollowTrendLifePortfolioPositionListData: {},
+    etfFollowTrendLifePortfolioPositionListData: {},
     threeEtfLifePortfolioPositionListData: {},
     sevenEtfLifePortfolioPositionListData: {},
     lifeSuperPortfolioData: {},
@@ -34,6 +36,7 @@ export const portfolioReducer = (state = initialState, action) => {
         case FETCH_SHARE_LIFE_PORTFOLIO_POSITION_LIST:              return {...state, shareLifePortfolioPositionListData: {...action.payload}}
         case FETCH_SHARE_MOMENTUM_LIFE_PORTFOLIO_POSITION_LIST:     return {...state, shareMomentumLifePortfolioPositionListData: {...action.payload}}
         case FETCH_SHARE_FOLLOW_TREND_LIFE_PORTFOLIO_POSITION_LIST: return {...state, shareFollowTrendLifePortfolioPositionListData: {...action.payload}}
+        case FETCH_ETF_FOLLOW_TREND_LIFE_PORTFOLIO_POSITION_LIST:   return {...state, etfFollowTrendLifePortfolioPositionListData: {...action.payload}}
         case FETCH_THREE_ETF_LIFE_PORTFOLIO_POSITION_LIST:          return {...state, threeEtfLifePortfolioPositionListData: {...action.payload}}
         case FETCH_SEVEN_ETF_LIFE_PORTFOLIO_POSITION_LIST:          return {...state, sevenEtfLifePortfolioPositionListData: {...action.payload}}
         case FETCH_LIFE_SUPER_PORTFOLIO:                            return {...state, lifeSuperPortfolioData: {...action.payload}}
