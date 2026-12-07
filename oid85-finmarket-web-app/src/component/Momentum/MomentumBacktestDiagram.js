@@ -9,7 +9,7 @@ export const MomentumBacktestDiagram = ({series}) => {
             <ComposedChart                                    
                 data={series}
                 height={500}
-                width={930}
+                width={1900}
             >
                 <CartesianGrid />       
                 <XAxis dataKey="date" type="category" allowDuplicatedCategory={false} />                

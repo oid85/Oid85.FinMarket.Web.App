@@ -91,9 +91,6 @@ export const MomentumMonitor = () => {
                     <div className='momentum-container'>
                         <MomentumBacktestDiagram series={momentumMonitorData.result.backtestSeries}/>
                     </div> 
-                    <div className='momentum-container'>
-                        <MomentumLineDiagram series={momentumMonitorData.result.priceDynamicSeries}/>
-                    </div>                                                                               
                 </div>
                 <div>За последний квартал</div>
                 <div className='horizontal-container'>
