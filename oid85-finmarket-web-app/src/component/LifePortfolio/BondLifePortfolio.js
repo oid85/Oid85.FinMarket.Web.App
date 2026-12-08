@@ -53,7 +53,7 @@ export const BondLifePortfolio = () => {
                         <LifePortfolioEquityDiagram series={portfolioData.result.moneyStatistics.equitySeries}/>
                     </div>               
                 </div>  
-                <div>Состав</div>
+                <div>Состав по эмитентам</div>
                 <div className='horizontal-container'>
                     <div className='life-portfolio-border-style life-portfolio-number'>№</div>
                     <div className='life-portfolio-border-style life-portfolio-name'>Наименование</div>         
@@ -76,7 +76,7 @@ export const BondLifePortfolio = () => {
                         </div>
                     ))
                 }                                    
-                <div>Состав</div>
+                <div>Состав по бумагам</div>
                 {
                     portfolioData.result.emitentPositions.map((emitentPosition) => (
                         <div className='horizontal-container life-portfolio-container'>
