@@ -59,6 +59,7 @@ export const BondLifePortfolio = () => {
                     <div className='life-portfolio-border-style life-portfolio-name'>Наименование</div>         
                     <div className='life-portfolio-border-style life-portfolio-rating'>Рейтинг</div>         
                     <div className='life-portfolio-border-style life-portfolio-percent'>Доля (life), %</div>                    
+                    <div className='life-portfolio-border-style life-portfolio-percent'>Доля (расч.), %</div>                    
                     <div className='life-portfolio-border-style life-portfolio-delta-percent-text'>Изм., %</div>
                     <div className='life-portfolio-border-style life-portfolio-recommendation'>Рекоменд.</div>
                     <div className='life-portfolio-border-style life-portfolio-cost'>Стоимость (life), руб</div>                    
@@ -70,6 +71,7 @@ export const BondLifePortfolio = () => {
                             <div className='life-portfolio-border-style life-portfolio-name' style={{backgroundColor: emitentPosition.colorFill}}>{emitentPosition.emitentName}</div>
                             <div className='life-portfolio-border-style life-portfolio-rating' style={{backgroundColor: emitentPosition.colorFill}}>{emitentPosition.rating}</div>
                             <div className='life-portfolio-border-style life-portfolio-percent' style={{backgroundColor: emitentPosition.colorFill}}>{`${formatNumber(emitentPosition.lifePercent)} %`}</div>                            
+                            <div className='life-portfolio-border-style life-portfolio-percent' style={{backgroundColor: emitentPosition.colorFill}}>{`${formatNumber(emitentPosition.percent)} %`}</div>                            
                             <div className='life-portfolio-border-style life-portfolio-delta-percent-text' style={{backgroundColor: emitentPosition.colorFill}}>{emitentPosition.deltaPercentText}</div>  
                             <div className='life-portfolio-border-style life-portfolio-recommendation' style={{backgroundColor: emitentPosition.colorFill}}>{emitentPosition.recommendation}</div>  
                             <div className='life-portfolio-border-style life-portfolio-cost' style={{backgroundColor: emitentPosition.colorFill}}>{`${formatNumber(emitentPosition.lifeCost)} руб.`}</div>
