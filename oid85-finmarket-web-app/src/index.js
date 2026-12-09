@@ -8,15 +8,12 @@ import App from './App'
 import reportWebVitals from './reportWebVitals'
 import { rootReducer } from './redux/reducers/rootReducer'
 import { sagaWatcherTrendDynamic } from './redux/sagas/sagaTrendDynamic'
-import { sagaWatcherCompareTrend } from './redux/sagas/sagaCompareTrend'
 import { sagaWatcherInstrument } from './redux/sagas/sagaInstrument'
 import { sagaWatcherFundamentalParameter } from './redux/sagas/sagaFundamentalParameter'
 import { sagaWatcherMacroParameter } from './redux/sagas/sagaMacroParameter'
 import { sagaWatcherWeekTrendDelta } from './redux/sagas/sagaWeekTrendDelta'
 import { sagaWatcherPortfolio } from './redux/sagas/sagaPortfolio'
 import { sagaWatcherBondAnalyse } from './redux/sagas/sagaBondAnalyse'
-import { sagaWatcherClosePriceDiagram } from './redux/sagas/sagaClosePriceDiagram'
-import { sagaWatcherTrendAggregateDiagram } from './redux/sagas/sagaTrendAggregateDiagram'
 import { sagaWatcherAlgo } from './redux/sagas/sagaAlgo'
 import { sagaWatcherStatArbitrage } from './redux/sagas/sagaStatArbitrage'
 import { sagaWatcherMomentum } from './redux/sagas/sagaMomentum'
@@ -31,15 +28,12 @@ const composedEnhancers = compose(middlewareEnhancer)
 const store = createStore(rootReducer, undefined, composedEnhancers)
 
 saga.run(sagaWatcherTrendDynamic)
-saga.run(sagaWatcherCompareTrend)
 saga.run(sagaWatcherInstrument)
 saga.run(sagaWatcherFundamentalParameter)
 saga.run(sagaWatcherMacroParameter)
 saga.run(sagaWatcherWeekTrendDelta)
 saga.run(sagaWatcherPortfolio)
 saga.run(sagaWatcherBondAnalyse)
-saga.run(sagaWatcherClosePriceDiagram)
-saga.run(sagaWatcherTrendAggregateDiagram)
 saga.run(sagaWatcherAlgo)
 saga.run(sagaWatcherStatArbitrage)
 saga.run(sagaWatcherMomentum)
