@@ -13,8 +13,7 @@ export const MomentumDeltaPriceDiagram = ({series}) => {
                 width={250}
             >        
                 <XAxis hide={true} dataKey="date" type="category" allowDuplicatedCategory={false} />         
-                <YAxis hide={true} domain={['auto', 'auto']}/>
-                <Legend />
+                <YAxis hide={true} domain={['auto', 'auto']}/>                
                 {
                     series[0]
                     ? 
@@ -32,6 +31,7 @@ export const MomentumDeltaPriceDiagram = ({series}) => {
                     :
                     <div></div>
                 }
+                <Tooltip itemSorter={(item) => { return (item.value) * -1 }}/>
             </ComposedChart>
             </div>
         </React.Fragment>                

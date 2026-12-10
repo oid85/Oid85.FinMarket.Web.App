@@ -85,7 +85,7 @@ export const MomentumMonitor = () => {
                 </div>
                 <div className='horizontal-container'>
                     {
-                        momentumMonitorData.result.priceWithStopSeries.map((seriesList) => (
+                        momentumMonitorData.result.priceSeries.map((seriesList) => (
                             <MomentumPriceWithStopDiagram series={seriesList}/>
                         ))                        
                     }
