@@ -3,19 +3,24 @@ import {useDispatch, useSelector} from 'react-redux'
 import { fetchMomentumVersion, sagaMomentumMonitor } from '../../redux/actions/momentumActions'
 import Loader from '../Loader/Loader'
 import { EditMomentumPortfolioTotalSumModal } from './EditMomentumPortfolioTotalSumModal'
-import { MomentumBacktestDiagram } from './MomentumBacktestDiagram'
+import { MomentumEquityDiagram } from './MomentumEquityDiagram'
 import { MomentumMetric } from './MomentumMetric'
 import { MomentumPosition } from './MomentumPosition'
 import { MomentumLineDiagram } from './MomentumLineDiagram'
 import { MomentumPriceWithStopDiagram } from './MomentumPriceWithStopDiagram'
 import { MomentumMessage } from './MomentumMessage'
-import { MomentumTickerStatistic } from './MomentumTickerStatistic'
+import { MomentumTickerStopStatistic } from './MomentumTickerStopStatistic'
 import { MomentumTotalSum } from './MomentumTotalSum'
 import './styles.css'
+import { MomentumDeltaPriceDiagram } from './MomentumDeltaPriceDiagram'
 
 export const MomentumMonitor = () => {
     
-    const strategyVersions = ['LifeClassic', 'SevenEtfClassic']
+    const strategyVersions = [
+        'LifeClassic', 
+        'SevenEtfClassic'
+    ]
+
     const dispatch = useDispatch()
     const loading = useSelector(state => state.app.loading)
     const momentumMonitorData = useSelector(state => state.momentum.momentumMonitorData)
@@ -78,24 +83,31 @@ export const MomentumMonitor = () => {
                         ))                        
                     }
                 </div>
-                <div>График цены за 15 дней</div>
                 <div className='horizontal-container'>
                     {
                         momentumMonitorData.result.priceWithStopSeries.map((seriesList) => (
                             <MomentumPriceWithStopDiagram series={seriesList}/>
                         ))                        
                     }
-                </div>                
-                <div>За все время</div>
+                </div>
+                <div>{`Графики цен с процентом роста за ${momentumMonitorData.result.period} дней`}</div>
+                <div className='horizontal-container-wrap'>
+                {                    
+                    momentumMonitorData.result.tickerDeltaStatistics.map((tickerDeltaStatistic) => (                        
+                        <MomentumDeltaPriceDiagram series={tickerDeltaStatistic.diagramSeries}/>
+                    ))
+                }
+                </div>
+                <div>Капитал за все время</div>
                 <div className='horizontal-container'>
                     <div className='momentum-container'>
-                        <MomentumBacktestDiagram series={momentumMonitorData.result.backtestSeries}/>
+                        <MomentumEquityDiagram series={momentumMonitorData.result.equitySeries}/>
                     </div> 
                 </div>
-                <div>За последний квартал</div>
+                <div>Капитал за последний квартал</div>
                 <div className='horizontal-container'>
                     <div className='momentum-container'>
-                        <MomentumBacktestDiagram series={momentumMonitorData.result.shortBacktestSeries}/>
+                        <MomentumEquityDiagram series={momentumMonitorData.result.shortEquitySeries}/>
                     </div>               
                 </div>                
                 <div>Сообщения</div>
@@ -117,8 +129,8 @@ export const MomentumMonitor = () => {
                         <div className='momentum-ticker-statistic-value border-style'>Выбито СЛ, %</div>
                     </div>                    
                     {
-                        momentumMonitorData.result.tickerStatistic.map((tickerStatisticItem) => (
-                            <MomentumTickerStatistic tickerStatisticItem={tickerStatisticItem}/>     
+                        momentumMonitorData.result.tickerStopStatistics.map((tickerStatistic) => (
+                            <MomentumTickerStopStatistic tickerStatistic={tickerStatistic}/>     
                         ))                        
                     }
                 </div>                                            
