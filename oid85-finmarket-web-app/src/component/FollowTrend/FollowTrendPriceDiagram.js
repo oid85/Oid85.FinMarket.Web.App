@@ -9,12 +9,11 @@ export const FollowTrendPriceDiagram = ({series}) => {
             <div>{series[1].name}</div>           
             <ComposedChart                                    
                 data={series}
-                height={300}
-                width={450}
+                height={150}
+                width={250}
             >        
                 <XAxis hide={true} dataKey="date" type="category" allowDuplicatedCategory={false} />         
                 <YAxis hide={true} domain={['auto', 'auto']}/>
-                <Legend />
                 {
                     series[0]
                     ? 
