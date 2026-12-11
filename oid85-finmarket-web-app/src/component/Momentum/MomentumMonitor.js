@@ -6,7 +6,6 @@ import { EditMomentumPortfolioTotalSumModal } from './EditMomentumPortfolioTotal
 import { MomentumEquityDiagram } from './MomentumEquityDiagram'
 import { MomentumMetric } from './MomentumMetric'
 import { MomentumPosition } from './MomentumPosition'
-import { MomentumLineDiagram } from './MomentumLineDiagram'
 import { MomentumPriceWithStopDiagram } from './MomentumPriceWithStopDiagram'
 import { MomentumMessage } from './MomentumMessage'
 import { MomentumTickerStopStatistic } from './MomentumTickerStopStatistic'
@@ -17,8 +16,8 @@ import { MomentumDeltaPriceDiagram } from './MomentumDeltaPriceDiagram'
 export const MomentumMonitor = () => {
     
     const strategyVersions = [
-        'LifeClassic', 
-        'SevenEtfClassic'
+        'LifeShareClassic', 
+        'EtfClassic'
     ]
 
     const dispatch = useDispatch()

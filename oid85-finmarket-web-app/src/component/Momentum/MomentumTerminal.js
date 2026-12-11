@@ -18,7 +18,7 @@ import { MomentumTerminalTaskSyncStop } from './MomentumTerminalTaskSyncStop'
 
 export const MomentumTerminal = () => {
     
-    const strategyVersions = ['LifeClassic']
+    const strategyVersions = ['LifeShareClassic']
     const dispatch = useDispatch()
     const loading = useSelector(state => state.app.loading)
     const momentumTerminalData = useSelector(state => state.momentum.momentumTerminalData)
