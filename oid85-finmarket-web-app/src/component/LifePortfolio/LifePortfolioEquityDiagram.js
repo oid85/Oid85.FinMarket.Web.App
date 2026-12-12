@@ -8,7 +8,7 @@ export const LifePortfolioEquityDiagram = ({series}) => {
             <div className='momentum-diagram'>
             <ComposedChart                                    
                 data={series}
-                height={500}
+                height={450}
                 width={1600}
             >
                 <CartesianGrid />       
