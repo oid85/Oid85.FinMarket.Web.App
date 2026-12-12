@@ -17,20 +17,21 @@ export const FundamentalScreen = () => {
             {alert && <Alert text={alert} />}
             <Tabs>
                 <TabList>
-                <Tab title='Таблица фундаментальных данных'>Фунд. табл.</Tab>
-                <Tab title='Фундаментальные данные по компании'>Фунд. комп.</Tab>
                 <Tab title='Фундаментальный рейтинг'>Фунд. рейт.</Tab>
+                <Tab title='Таблица фундаментальных данных'>Фунд. табл.</Tab>
+                <Tab title='Фундаментальные данные по компании'>Фунд. комп.</Tab>                
                 <Tab title='Фундаментальные данные по сектору'>Фунд. сект.</Tab>
                 </TabList>
+                <TabPanel>
+                    <FundamentalRatingListScreen />                    
+                </TabPanel>                  
                 <TabPanel>
                     <FundamentalParameterListScreen />                    
                 </TabPanel>     
                 <TabPanel>
                     <FundamentalParameterCompanyScreen />                    
                 </TabPanel>       
-                <TabPanel>
-                    <FundamentalRatingListScreen />                    
-                </TabPanel>   
+
                 <TabPanel>
                     <FundamentalParameterSectorScreen />                    
                 </TabPanel>                                                                                                                           

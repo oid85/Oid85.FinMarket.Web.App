@@ -96,6 +96,7 @@ import ntzl from "./img/ntzl.png"
 import nvtk from "./img/nvtk.png"
 import obne from "./img/obne.png"
 import ogkb from "./img/ogkb.png"
+import ofz from "./img/ofz.png"
 import okey from "./img/okey.png"
 import orup from "./img/orup.png"
 import ozon from "./img/ozon.png"
@@ -179,6 +180,28 @@ import gazpf from "./img/gazpf.png"
 import imoexf from "./img/imoexf.png"
 
 import gold from "./img/gold.png"
+
+import sibur from "./img/sibur.png"
+import pgk from "./img/pgk.png"
+import rzhd from "./img/rzhd.png"
+import oblako from "./img/oblako.png"
+import borec from "./img/borec.png"
+import evraz from "./img/evraz.png"
+import ntlift from "./img/ntlift.png"
+import brusnika from "./img/brusnika.png"
+import fpk from "./img/fpk.png"
+import avtofinance from "./img/avtofinance.png"
+import metalloinvest from "./img/metalloinvest.png"
+import gtlk from "./img/gtlk.png"
+import deloports from "./img/deloports.png"
+import veb from "./img/veb.png"
+import psb from "./img/psb.png"
+import atom from "./img/atom.png"
+import post from "./img/post.png"
+import pkt from "./img/pkt.png"
+import evroplan from "./img/evroplan.png"
+import novotrans from "./img/novotrans.png"
+import rshb from "./img/rshb.png"
 
 export const Ticker = ({value, height, width}) => {
     
@@ -290,6 +313,7 @@ export const Ticker = ({value, height, width}) => {
         case 'obnep':
         case 'obne': return <img src={obne} alt="" height={height} width={width}/>
         case 'ogkb': return <img src={ogkb} alt="" height={height} width={width}/>
+        case 'ofz': return <img src={ofz} alt="" height={height} width={width}/>
         case 'okey': return <img src={okey} alt="" height={height} width={width}/>
         case 'orup': return <img src={orup} alt="" height={height} width={width}/>
         case 'ozon': return <img src={ozon} alt="" height={height} width={width}/>
@@ -376,9 +400,31 @@ export const Ticker = ({value, height, width}) => {
         case 'sberf': return <img src={sberf} alt="" height={height} width={width}/>
         case 'usdrubf': return <img src={usdrubf} alt="" height={height} width={width}/>
         case 'gazpf': return <img src={gazpf} alt="" height={height} width={width}/>
-        case 'imoexf': return <img src={imoexf} alt="" height={height} width={width}/>
+        case 'imoexf': return <img src={imoexf} alt="" height={height} width={width}/>        
 
         case 'gold': return <img src={gold} alt="" height={height} width={width}/>
+
+        case 'sibur': return <img src={sibur} alt="" height={height} width={width}/>
+        case 'pgk': return <img src={pgk} alt="" height={height} width={width}/>
+        case 'rzhd': return <img src={rzhd} alt="" height={height} width={width}/>
+        case 'oblako': return <img src={oblako} alt="" height={height} width={width}/>
+        case 'borec': return <img src={borec} alt="" height={height} width={width}/>
+        case 'evraz': return <img src={evraz} alt="" height={height} width={width}/>
+        case 'ntlift': return <img src={ntlift} alt="" height={height} width={width}/>
+        case 'brusnika': return <img src={brusnika} alt="" height={height} width={width}/>
+        case 'fpk': return <img src={fpk} alt="" height={height} width={width}/>
+        case 'avtofinance': return <img src={avtofinance} alt="" height={height} width={width}/>
+        case 'metalloinvest': return <img src={metalloinvest} alt="" height={height} width={width}/>
+        case 'gtlk': return <img src={gtlk} alt="" height={height} width={width}/>
+        case 'deloports': return <img src={deloports} alt="" height={height} width={width}/>
+        case 'veb': return <img src={veb} alt="" height={height} width={width}/>
+        case 'psb': return <img src={psb} alt="" height={height} width={width}/>
+        case 'atom': return <img src={atom} alt="" height={height} width={width}/>
+        case 'post': return <img src={post} alt="" height={height} width={width}/>
+        case 'pkt': return <img src={pkt} alt="" height={height} width={width}/>
+        case 'evroplan': return <img src={evroplan} alt="" height={height} width={width}/>
+        case 'novotrans': return <img src={novotrans} alt="" height={height} width={width}/>
+        case 'rshb': return <img src={rshb} alt="" height={height} width={width}/>
 
         default:
             return <div style={{width: width}}></div>

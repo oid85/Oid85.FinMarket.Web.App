@@ -57,6 +57,7 @@ export const BondLifePortfolio = () => {
                 <div>Состав по эмитентам</div>
                 <div className='horizontal-container'>
                     <div className='life-portfolio-border-style life-portfolio-number'>№</div>
+                    <div className='life-portfolio-border-style' style={{width: 24}}></div>
                     <div className='life-portfolio-border-style life-portfolio-name'>Наименование</div>         
                     <div className='life-portfolio-border-style life-portfolio-rating'>Рейтинг</div>         
                     <div className='life-portfolio-border-style life-portfolio-percent'>Доля (life), %</div>                    
@@ -69,6 +70,7 @@ export const BondLifePortfolio = () => {
                     portfolioData.result.emitentPositions.map((emitentPosition) => (
                         <div className='horizontal-container'>
                             <div className='life-portfolio-border-style life-portfolio-number' style={{backgroundColor: emitentPosition.colorFill}}>{emitentPosition.number}</div>
+                            <div className='life-portfolio-border-style'><Ticker value={emitentPosition.alias} width={22} height={22} /></div>
                             <div className='life-portfolio-border-style life-portfolio-name' style={{backgroundColor: emitentPosition.colorFill}}>{emitentPosition.emitentName}</div>
                             <div className='life-portfolio-border-style life-portfolio-rating' style={{backgroundColor: emitentPosition.colorFill}}>{emitentPosition.rating}</div>
                             <div className='life-portfolio-border-style life-portfolio-percent' style={{backgroundColor: emitentPosition.colorFill}}>{`${formatNumber(emitentPosition.lifePercent)} %`}</div>                            
