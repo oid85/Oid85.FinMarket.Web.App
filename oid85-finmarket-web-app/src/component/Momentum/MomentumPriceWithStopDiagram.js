@@ -8,8 +8,8 @@ export const MomentumPriceWithStopDiagram = ({series}) => {
             <div className='momentum-diagram'>
             <ComposedChart                                    
                 data={series}
-                height={100}
-                width={187}
+                height={150}
+                width={200}
             >        
                 <XAxis hide={true} dataKey="date" type="category" allowDuplicatedCategory={false} />         
                 <YAxis hide={true} domain={['auto', 'auto']}/>

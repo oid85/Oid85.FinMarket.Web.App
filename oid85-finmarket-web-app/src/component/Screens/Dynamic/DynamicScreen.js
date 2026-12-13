@@ -16,19 +16,19 @@ export const DynamicScreen = () => {
             {alert && <Alert text={alert} />}
             <Tabs>
                 <TabList>
-                    <Tab title='Динамика по дням'>Дни</Tab>
-                    <Tab title='Динамика по неделям'>Нед.</Tab>
-                    <Tab title='Сравнение с индексом'>Срав.</Tab>
+                    <Tab title='Сравнение с индексом'>Сравнение с индексом</Tab>
+                    <Tab title='Динамика по дням'>Динамика по дням</Tab>
+                    <Tab title='Динамика по неделям'>Динамика по неделям</Tab>                    
                 </TabList>
+                <TabPanel>
+                    <CompareBenchmarkScreen />
+                </TabPanel>                 
                 <TabPanel>
                     <TrendDynamicScreen />                                        
                 </TabPanel>    
                 <TabPanel>
                     <WeekTrendDeltaScreen />
-                </TabPanel>    
-                <TabPanel>
-                    <CompareBenchmarkScreen />
-                </TabPanel>                                                                                                                                                 
+                </TabPanel>                                                                                                                                                    
             </Tabs>
         </React.Fragment>
     )     

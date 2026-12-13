@@ -9,8 +9,8 @@ export const MomentumDeltaPriceDiagram = ({series}) => {
             <div>{series[0].name}</div>           
             <ComposedChart                                    
                 data={series}
-                height={150}
-                width={250}
+                height={175}
+                width={300}
             >        
                 <XAxis hide={true} dataKey="date" type="category" allowDuplicatedCategory={false} />         
                 <YAxis hide={true} domain={['auto', 'auto']}/>                
