@@ -43,8 +43,6 @@ export const FundamentalParameterList = () => {
             ? <Loader/>
             :
             <div className='fundamental-parameter-container'>                
-                <div>Не заполнено {fundamentalParameterListData.result.noFillDataCount} из {fundamentalParameterListData.result.totalCount}:</div>
-                <div>{fundamentalParameterListData.result.noFillDataTickers}</div>
                 {
                     fundamentalParameterListData.result.fundamentalParameters.map((fundamentalParameter) => (
                         <div style={{backgroundColor: GetColorEmitent(fundamentalParameter.fillData)}}>
@@ -87,23 +85,7 @@ export const FundamentalParameterList = () => {
                                         <div className='ticker-cell'>{fundamentalParameter.ticker}</div>
                                     </div>
                                     <div className='name-cell'>{fundamentalParameter.name}</div>
-                                    <div className='name-sector'>{fundamentalParameter.sector}</div>
-                                    <div className='moex-cell-text'>Доля в IMOEX</div>
-                                    <div 
-                                        className='moex-cell-value fundamental-parameter-border-style'
-                                        onDoubleClick={() => {
-                                            dispatch(fetchCurrentFundamentalParameter({ ticker: fundamentalParameter.ticker, type: 'Moex', period: '', value: fundamentalParameter.moex }))
-                                            dispatch(showEditFundamentalParameterModal())
-                                        }}                                        
-                                        >{fundamentalParameter.moex}</div>
-                                    <div className='mfso-cell-text'>Отчет</div>
-                                    <div 
-                                        className='mfso-cell-value fundamental-parameter-border-style'
-                                        onDoubleClick={() => {
-                                            dispatch(fetchCurrentFundamentalParameter({ ticker: fundamentalParameter.ticker, type: 'Report', period: '', value: fundamentalParameter.report }))
-                                            dispatch(showEditFundamentalParameterModal())
-                                        }}                                        
-                                        >{fundamentalParameter.report}</div>                                    
+                                    <div className='name-sector'>{fundamentalParameter.sector}</div>                                
                                 </div>                             
                                 <div>
                                     <div className='horizontal-container'>
