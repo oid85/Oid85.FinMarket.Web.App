@@ -1,6 +1,7 @@
 import { combineReducers } from 'redux'
 import { appReducer } from './appReducer'
 import { trendDynamicReducer } from './trendDynamicReducer'
+import { compareBenchmarkReducer } from './compareBenchmarkReducer'
 import { instrumentReducer } from './instrumentReducer'
 import { fundamentalParameterReducer } from './fundamentalParameterReducer'
 import { macroParameterReducer } from './macroParameterReducer'
@@ -17,6 +18,7 @@ import { followTrendReducer } from './followTrendReducer'
 export const rootReducer = combineReducers({
     app: appReducer,
 	trendDynamic: trendDynamicReducer,
+    compareBenchmark: compareBenchmarkReducer,
     instrument: instrumentReducer,
     fundamentalParameter: fundamentalParameterReducer,
     macroParameter: macroParameterReducer,

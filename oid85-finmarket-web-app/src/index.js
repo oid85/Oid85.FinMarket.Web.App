@@ -8,6 +8,7 @@ import App from './App'
 import reportWebVitals from './reportWebVitals'
 import { rootReducer } from './redux/reducers/rootReducer'
 import { sagaWatcherTrendDynamic } from './redux/sagas/sagaTrendDynamic'
+import { sagaWatcherCompareBenchmark } from './redux/sagas/sagaCompareBenchmark'
 import { sagaWatcherInstrument } from './redux/sagas/sagaInstrument'
 import { sagaWatcherFundamentalParameter } from './redux/sagas/sagaFundamentalParameter'
 import { sagaWatcherMacroParameter } from './redux/sagas/sagaMacroParameter'
@@ -28,6 +29,7 @@ const composedEnhancers = compose(middlewareEnhancer)
 const store = createStore(rootReducer, undefined, composedEnhancers)
 
 saga.run(sagaWatcherTrendDynamic)
+saga.run(sagaWatcherCompareBenchmark)
 saga.run(sagaWatcherInstrument)
 saga.run(sagaWatcherFundamentalParameter)
 saga.run(sagaWatcherMacroParameter)
