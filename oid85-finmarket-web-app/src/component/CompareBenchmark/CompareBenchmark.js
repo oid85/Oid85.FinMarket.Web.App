@@ -45,7 +45,7 @@ export const CompareBenchmark = () => {
                                             className='compare-benchmark-ticker-cell compare-benchmark-border-style' 
                                             style={{backgroundColor: moreItem.colorFill}}>
                                             <div className='horizontal-container'>
-                                                <div><Ticker value={moreItem.ticker} width={20} height={20} /></div>
+                                                <div><Ticker value={moreItem.ticker} width={14} height={14} /></div>
                                                 <div>{moreItem.ticker}</div>
                                                 <div hidden>{`${moreItem.deltaYieldBenchmark} %`}</div>
                                             </div>
@@ -76,7 +76,7 @@ export const CompareBenchmark = () => {
                                             className='compare-benchmark-ticker-cell compare-benchmark-border-style' 
                                             style={{backgroundColor: lessItem.colorFill}}>
                                             <div className='horizontal-container'>
-                                                <div><Ticker value={lessItem.ticker} width={20} height={20} /></div>
+                                                <div><Ticker value={lessItem.ticker} width={14} height={14} /></div>
                                                 <div>{lessItem.ticker}</div>
                                                 <div hidden>{`${lessItem.deltaYieldBenchmark} %`}</div>
                                             </div>
