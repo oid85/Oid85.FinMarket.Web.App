@@ -44,9 +44,11 @@ export const CompareBenchmark = () => {
                                             title={`${moreItem.ticker}, изм. ${moreItem.yield} %, лучше индекса на ${moreItem.deltaYieldBenchmark} %`}
                                             className='compare-benchmark-ticker-cell compare-benchmark-border-style' 
                                             style={{backgroundColor: moreItem.colorFill}}>
-                                            <div><Ticker value={moreItem.ticker} width={22} height={22} /></div>
-                                            <div>{moreItem.ticker}</div>
-                                            <div hidden>{`${moreItem.deltaYieldBenchmark} %`}</div>
+                                            <div className='horizontal-container'>
+                                                <div><Ticker value={moreItem.ticker} width={20} height={20} /></div>
+                                                <div>{moreItem.ticker}</div>
+                                                <div hidden>{`${moreItem.deltaYieldBenchmark} %`}</div>
+                                            </div>
                                         </div>
                                     ))
                                 }
@@ -73,9 +75,11 @@ export const CompareBenchmark = () => {
                                             title={`${lessItem.ticker}, изм. ${lessItem.yield} %, хуже индекса на ${lessItem.deltaYieldBenchmark} %`}
                                             className='compare-benchmark-ticker-cell compare-benchmark-border-style' 
                                             style={{backgroundColor: lessItem.colorFill}}>
-                                            <div><Ticker value={lessItem.ticker} width={22} height={22} /></div>
-                                            <div>{lessItem.ticker}</div>
-                                            <div hidden>{`${lessItem.deltaYieldBenchmark} %`}</div>
+                                            <div className='horizontal-container'>
+                                                <div><Ticker value={lessItem.ticker} width={20} height={20} /></div>
+                                                <div>{lessItem.ticker}</div>
+                                                <div hidden>{`${lessItem.deltaYieldBenchmark} %`}</div>
+                                            </div>
                                         </div>
                                     ))
                                 }
