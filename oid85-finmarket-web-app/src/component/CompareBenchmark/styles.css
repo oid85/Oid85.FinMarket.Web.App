@@ -18,12 +18,12 @@
 .compare-benchmark-calendar-cell {
     text-align: left;    
     height: 52px;
-    width: 50px;
+    width: 45px;
     font-size: 12px;    
 }
 
 .compare-benchmark-ticker-cell {
     text-align: left;    
-    width: 50px;
+    width: 45px;
     font-size: 10px;    
 }
