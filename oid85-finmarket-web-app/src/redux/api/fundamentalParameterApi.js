@@ -10,6 +10,10 @@ export const getFundamentalRatingListFromApi = async (filterType) => {
     return sendAnalyticPostRequest(`${controller}/rating/list`, {filterType})
 }
 
+export const getFundamentalDividendListFromApi = async () => {
+    return sendAnalyticPostRequest(`${controller}/dividend/list`, {})
+}
+
 export const getFundamentalBySectorFromApi = async (sector) => {
     return sendAnalyticPostRequest(`${controller}/sector`, {sector})
 }

@@ -1,12 +1,14 @@
 import {
     SAGA_FUNDAMENTAL_PARAMETER_LIST,
     SAGA_FUNDAMENTAL_RATING_LIST,
+	SAGA_FUNDAMENTAL_DIVIDEND_LIST,
     SAGA_EDIT_FUNDAMENTAL_PARAMETER,
     SAGA_DELETE_FUNDAMENTAL_PARAMETER,
     SAGA_FUNDAMENTAL_BY_SECTOR,
     SAGA_FUNDAMENTAL_BY_COMPANY,
     FETCH_FUNDAMENTAL_PARAMETER_LIST,
     FETCH_FUNDAMENTAL_RATING_LIST,
+	FETCH_FUNDAMENTAL_DIVIDEND_LIST,
     FETCH_CURRENT_FUNDAMENTAL_PARAMETER,
     FETCH_FUNDAMENTAL_BY_SECTOR,
     FETCH_FUNDAMENTAL_BY_COMPANY,
@@ -40,6 +42,12 @@ export const sagaFundamentalRatingList = () => {
     }
 }
 
+export const sagaFundamentalDividendList = () => {
+    return {
+        type: SAGA_FUNDAMENTAL_DIVIDEND_LIST
+    }
+}
+
 export const sagaEditFundamentalParameter = () => {
     return {
         type: SAGA_EDIT_FUNDAMENTAL_PARAMETER
@@ -62,6 +70,13 @@ export const fetchFundamentalParameterList = (data) => {
 export const fetchFundamentalRatingList = (data) => {
     return {
         type: FETCH_FUNDAMENTAL_RATING_LIST,
+        payload: data
+    }
+}
+
+export const fetchFundamentalDividendList = (data) => {
+    return {
+        type: FETCH_FUNDAMENTAL_DIVIDEND_LIST,
         payload: data
     }
 }

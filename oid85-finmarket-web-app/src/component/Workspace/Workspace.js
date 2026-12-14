@@ -22,7 +22,7 @@ export const Workspace = () => {
             <Tabs>
                 <TabList>
                     <Tab title='Динамика'>Динамика</Tab>
-                    <Tab title='Фундаментал'>Фунд.</Tab>                    
+                    <Tab title='Фундаментал'>Фундаментал</Tab>                    
                     <Tab title='Макро'>Макро</Tab>
                     <Tab title='Портфель Life'>Портфель Life</Tab>
                     <Tab title='Бектест портфеля'>Бэктест</Tab>

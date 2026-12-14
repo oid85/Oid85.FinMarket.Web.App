@@ -2,12 +2,14 @@ import {call, put, select, takeEvery} from 'redux-saga/effects'
 import {
     fetchFundamentalParameterList, 
     fetchFundamentalRatingList, 
+	fetchFundamentalDividendList, 
     fetchFundamentalBySector, 
     fetchFundamentalByCompany
 } from '../actions/fundamentalParameterActions'
 import {
     SAGA_FUNDAMENTAL_PARAMETER_LIST,
     SAGA_FUNDAMENTAL_RATING_LIST,
+	SAGA_FUNDAMENTAL_DIVIDEND_LIST,
     SAGA_FUNDAMENTAL_BY_SECTOR,
     SAGA_FUNDAMENTAL_BY_COMPANY,
     SAGA_EDIT_FUNDAMENTAL_PARAMETER,
@@ -16,6 +18,7 @@ import {
 import {
     getFundamentalParameterListFromApi,
     getFundamentalRatingListFromApi,
+	getFundamentalDividendListFromApi,
     getFundamentalBySectorFromApi,
     getFundamentalByCompanyFromApi,
     editFundamentalParameterFromApi,
@@ -30,6 +33,7 @@ const currentFilterType = (state) => state.filter.filterType
 export function* sagaWatcherFundamentalParameter() {
     yield takeEvery(SAGA_FUNDAMENTAL_PARAMETER_LIST, sagaWorkerFundamentalParameterList)
     yield takeEvery(SAGA_FUNDAMENTAL_RATING_LIST, sagaWorkerFundamentalRatingList)
+	yield takeEvery(SAGA_FUNDAMENTAL_DIVIDEND_LIST, sagaWorkerFundamentalDividendList)
     yield takeEvery(SAGA_FUNDAMENTAL_BY_SECTOR, sagaWorkerFundamentalBySector)
     yield takeEvery(SAGA_FUNDAMENTAL_BY_COMPANY, sagaWorkerFundamentalByCompany)
     yield takeEvery(SAGA_EDIT_FUNDAMENTAL_PARAMETER, sagaWorkerEditFundamentalParameter)
@@ -45,6 +49,11 @@ function* sagaWorkerFundamentalRatingList() {
     let filterType = yield select(currentFilterType)
     let result = yield call(getFundamentalRatingListFromApi, filterType)    
     yield put(fetchFundamentalRatingList(result))
+}
+
+function* sagaWorkerFundamentalDividendList() {    
+    let result = yield call(getFundamentalDividendListFromApi)    
+    yield put(fetchFundamentalDividendList(result))
 }
 
 function* sagaWorkerFundamentalBySector() {
