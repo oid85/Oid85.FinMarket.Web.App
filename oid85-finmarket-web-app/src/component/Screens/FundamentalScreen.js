@@ -7,6 +7,7 @@ import { FundamentalParameterListScreen } from './FundamentalParameterListScreen
 import { FundamentalParameterCompanyScreen } from './FundamentalParameterCompanyScreen'
 import { FundamentalRatingListScreen } from './FundamentalRatingListScreen'
 import { FundamentalParameterSectorScreen } from './FundamentalParameterSectorScreen'
+import { FundamentalDividendScreen } from './FundamentalDividendScreen'
 import './styles.css'
 
 export const FundamentalScreen = () => {
@@ -21,6 +22,7 @@ export const FundamentalScreen = () => {
                 <Tab title='Таблица фундаментальных данных'>Данные</Tab>
                 <Tab title='Фундаментальные данные по компании'>Компании</Tab>                
                 <Tab title='Фундаментальные данные по сектору'>Сектора</Tab>
+                <Tab title='Дивиденды 2027'>Дивиденды 2027</Tab>
                 </TabList>
                 <TabPanel>
                     <FundamentalRatingListScreen />                    
@@ -31,10 +33,12 @@ export const FundamentalScreen = () => {
                 <TabPanel>
                     <FundamentalParameterCompanyScreen />                    
                 </TabPanel>       
-
                 <TabPanel>
                     <FundamentalParameterSectorScreen />                    
-                </TabPanel>                                                                                                                           
+                </TabPanel>   
+                <TabPanel>
+                    <FundamentalDividendScreen />                    
+                </TabPanel>                                                                                                                                         
             </Tabs>
         </React.Fragment>
     )     
