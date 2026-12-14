@@ -10,6 +10,50 @@
     flex-direction: column;    
 }
 
+.fundamental-dividend-border-style {
+    border: 1px solid #000;     
+    margin: .5px;
+}
+
+.fundamental-dividend-container {     
+    font-size: 12px; 
+}
+
+.fundamental-dividend-number {
+    padding: 1px;
+    width: 30px;
+}
+
+.fundamental-dividend-ticker {
+    padding: 1px;
+    width: 50px;
+}
+
+.fundamental-dividend-name {
+    padding: 1px;
+    width: 250px;
+}
+
+.fundamental-dividend-sector {
+    padding: 1px;
+    width: 100px;
+}
+
+.fundamental-dividend-sum {
+    padding: 1px;
+    width: 100px;
+}
+
+.fundamental-dividend-yield {
+    padding: 1px;
+    width: 100px;
+}
+
+.fundamental-dividend-url {
+    padding: 1px;
+    width: 300px;
+}
+
 /*Edit modal*/
 .edit-modal-save-button {
     width: 100px;
