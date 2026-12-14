@@ -26,7 +26,7 @@ export const LifePortfolioScreen = () => {
                 <Tab title='Акции Баланс (А)'>Акции Баланс (А)</Tab>
                 <Tab title='Акции Моментум (Ф)'>Акции Моментум (Ф)</Tab>
                 <Tab title='Акции Тренд (Ф)'>Акции Тренд (Ф)</Tab>
-                <Tab title='ETF Тренд (Т)'>ETF Тренд (Т)</Tab>
+                <Tab title='ETF Следование тренду (Т)'>ETF Следование тренду (Т)</Tab>
                 <Tab title='ETF Баланс (Т)'>ETF Баланс (Т)</Tab>
                 <Tab title='ETF Баланс (Ф)'>ETF Баланс (Ф)</Tab>
                 </TabList>
