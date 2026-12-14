@@ -16,7 +16,7 @@
 }
 
 .fundamental-dividend-container {     
-    font-size: 12px; 
+    font-size: 16px; 
 }
 
 .fundamental-dividend-number {
@@ -26,12 +26,12 @@
 
 .fundamental-dividend-ticker {
     padding: 1px;
-    width: 50px;
+    width: 70px;
 }
 
 .fundamental-dividend-name {
     padding: 1px;
-    width: 250px;
+    width: 350px;
 }
 
 .fundamental-dividend-sector {
@@ -51,7 +51,7 @@
 
 .fundamental-dividend-url {
     padding: 1px;
-    width: 300px;
+    width: 400px;
 }
 
 /*Edit modal*/

@@ -71,13 +71,17 @@ function* sagaWorkerFundamentalByCompany() {
 function* sagaWorkerEditFundamentalParameter() {
     let fundamentalParameter = yield select(currentFundamentalParameter)    
     yield call(editFundamentalParameterFromApi, fundamentalParameter.ticker, fundamentalParameter.type, fundamentalParameter.period, fundamentalParameter.value, fundamentalParameter.extData)
-    let result = yield call(getFundamentalParameterListFromApi)    
-    yield put(fetchFundamentalParameterList(result))  
+    let fundamentalParameterList = yield call(getFundamentalParameterListFromApi)    
+    yield put(fetchFundamentalParameterList(fundamentalParameterList)) 
+    let fundamentalDividendList = yield call(getFundamentalDividendListFromApi)    
+    yield put(fetchFundamentalDividendList(fundamentalDividendList)) 
 }
 
 function* sagaWorkerDeleteFundamentalParameter() {
     let fundamentalParameter = yield select(currentFundamentalParameter)    
     yield call(deleteFundamentalParameterFromApi, fundamentalParameter.ticker, fundamentalParameter.type, fundamentalParameter.period)
-    let result = yield call(getFundamentalParameterListFromApi)    
-    yield put(fetchFundamentalParameterList(result))  
+    let fundamentalParameterList = yield call(getFundamentalParameterListFromApi)    
+    yield put(fetchFundamentalParameterList(fundamentalParameterList)) 
+    let fundamentalDividendList = yield call(getFundamentalDividendListFromApi)    
+    yield put(fetchFundamentalDividendList(fundamentalDividendList)) 
 }

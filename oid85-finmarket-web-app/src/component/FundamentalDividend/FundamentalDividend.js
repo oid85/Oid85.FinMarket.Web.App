@@ -32,7 +32,7 @@ export const FundamentalDividend = () => {
                  <div>Дивиденды 2027</div>
                 <div className='horizontal-container'>
                     <div className='fundamental-dividend-border-style fundamental-dividend-number'>№</div>
-                    <div className='fundamental-dividend-border-style' style={{width: 24}}></div>
+                    <div className='fundamental-dividend-border-style' style={{width: 30}}></div>
                     <div className='fundamental-dividend-border-style fundamental-dividend-ticker'>Тикер</div>
                     <div className='fundamental-dividend-border-style fundamental-dividend-name'>Наименование</div>
                     <div className='fundamental-dividend-border-style fundamental-dividend-sum'>Сумма, руб.</div>
@@ -40,15 +40,21 @@ export const FundamentalDividend = () => {
                     <div className='fundamental-dividend-border-style fundamental-dividend-url'>Url</div>                            
                 </div>
                 {
-                    fundamentalDividendListData.result.items.map((item) => (
+                    fundamentalDividendListData.result.items.map((dividend) => (
                         <div className='horizontal-container'>
-                            <div className='fundamental-dividend-border-style fundamental-dividend-number' style={{backgroundColor: item.colorFill}}>{item.number}</div>
-                            <div className='fundamental-dividend-border-style'><Ticker value={item.ticker} width={22} height={22} /></div>
-                            <div className='fundamental-dividend-border-style fundamental-dividend-ticker' style={{backgroundColor: item.colorFill}}>{item.ticker}</div>
-                            <div className='fundamental-dividend-border-style fundamental-dividend-name' style={{backgroundColor: item.colorFill}}>{item.name}</div>
-                            <div className='fundamental-dividend-border-style fundamental-dividend-sum' style={{backgroundColor: item.colorFill}}>{`${item.sum} руб.`}</div>
-                            <div className='fundamental-dividend-border-style fundamental-dividend-yield' style={{backgroundColor: item.colorFill}}>{`${item.yield} %`}</div>
-                            <div className='fundamental-dividend-border-style fundamental-dividend-url' style={{backgroundColor: item.colorFill}}>{item.url}</div>                            
+                            <div className='fundamental-dividend-border-style fundamental-dividend-number' style={{backgroundColor: dividend.colorFill}}>{dividend.number}</div>
+                            <div className='fundamental-dividend-border-style'><Ticker value={dividend.ticker} width={28} height={28} /></div>
+                            <div className='fundamental-dividend-border-style fundamental-dividend-ticker' style={{backgroundColor: dividend.colorFill}}>{dividend.ticker}</div>
+                            <div className='fundamental-dividend-border-style fundamental-dividend-name' style={{backgroundColor: dividend.colorFill}}>{dividend.name}</div>
+                            <div 
+                                className='fundamental-dividend-border-style fundamental-dividend-sum' 
+                                style={{backgroundColor: dividend.colorFill}}
+                                onDoubleClick={() => {
+                                    dispatch(fetchCurrentFundamentalParameter({ ticker: dividend.ticker, type: 'Dividend', period: '2027', value: dividend.sum }))
+                                    dispatch(showEditFundamentalParameterModal())
+                                }}>{`${dividend.sum} руб.`}</div>
+                            <div className='fundamental-dividend-border-style fundamental-dividend-yield' style={{backgroundColor: dividend.colorFill}}>{`${dividend.yield} %`}</div>
+                            <div className='fundamental-dividend-border-style fundamental-dividend-url' style={{backgroundColor: dividend.colorFill}}>{dividend.url}</div>                            
                         </div>
                     ))
                 }   
