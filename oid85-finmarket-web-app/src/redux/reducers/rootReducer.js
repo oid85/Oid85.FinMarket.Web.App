@@ -7,7 +7,6 @@ import { fundamentalParameterReducer } from './fundamentalParameterReducer'
 import { macroParameterReducer } from './macroParameterReducer'
 import { weekTrendDeltaReducer } from './weekTrendDeltaReducer'
 import { portfolioReducer } from './portfolioReducer'
-import { bondAnalyseReducer } from './bondAnalyseReducer'
 import { orderReducer } from './orderReducer'
 import { filterReducer } from './filterReducer'
 import { algoReducer } from './algoReducer'
@@ -24,7 +23,6 @@ export const rootReducer = combineReducers({
     macroParameter: macroParameterReducer,
     weekTrendDelta: weekTrendDeltaReducer,    
     portfolio: portfolioReducer,
-    bondAnalyse: bondAnalyseReducer,
     order: orderReducer,
     filter: filterReducer,
     algo: algoReducer,

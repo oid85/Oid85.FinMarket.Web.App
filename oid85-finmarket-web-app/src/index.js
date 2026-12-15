@@ -14,7 +14,6 @@ import { sagaWatcherFundamentalParameter } from './redux/sagas/sagaFundamentalPa
 import { sagaWatcherMacroParameter } from './redux/sagas/sagaMacroParameter'
 import { sagaWatcherWeekTrendDelta } from './redux/sagas/sagaWeekTrendDelta'
 import { sagaWatcherPortfolio } from './redux/sagas/sagaPortfolio'
-import { sagaWatcherBondAnalyse } from './redux/sagas/sagaBondAnalyse'
 import { sagaWatcherAlgo } from './redux/sagas/sagaAlgo'
 import { sagaWatcherStatArbitrage } from './redux/sagas/sagaStatArbitrage'
 import { sagaWatcherMomentum } from './redux/sagas/sagaMomentum'
@@ -35,7 +34,6 @@ saga.run(sagaWatcherFundamentalParameter)
 saga.run(sagaWatcherMacroParameter)
 saga.run(sagaWatcherWeekTrendDelta)
 saga.run(sagaWatcherPortfolio)
-saga.run(sagaWatcherBondAnalyse)
 saga.run(sagaWatcherAlgo)
 saga.run(sagaWatcherStatArbitrage)
 saga.run(sagaWatcherMomentum)
