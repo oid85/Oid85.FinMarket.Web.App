@@ -53,7 +53,7 @@ export const ShareFollowTrendLifePortfolio = () => {
                         <LifePortfolioYieldMetric title={"День"} text={"День"} yieldRub={portfolioData.result.moneyStatistics.dayYield} yieldPercent={portfolioData.result.moneyStatistics.dayYieldPercent} />
                     </div>                              
                 </div>
-                <div>За последний квартал</div>
+                <div>Капитал</div>
                 <div className='horizontal-container'>
                     <div className='life-portfolio-container'>
                         <LifePortfolioEquityDiagram series={portfolioData.result.moneyStatistics.equitySeries}/>
