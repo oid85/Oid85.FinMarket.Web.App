@@ -37,7 +37,7 @@ export const FundamentalDividend = () => {
                     <div className='fundamental-dividend-border-style fundamental-dividend-name'>Наименование</div>
                     <div className='fundamental-dividend-border-style fundamental-dividend-sum'>Сумма, руб.</div>
                     <div className='fundamental-dividend-border-style fundamental-dividend-yield'>ДД, %</div>
-                    <div className='fundamental-dividend-border-style fundamental-dividend-url'>Url</div>                            
+                    <div className='fundamental-dividend-border-style fundamental-dividend-url'>Источник</div>                            
                 </div>
                 {
                     fundamentalDividendListData.result.items.map((dividend) => (
