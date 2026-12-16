@@ -32,7 +32,7 @@ export const FundamentalDividend = () => {
                  <div>Дивиденды 2027</div>
                 <div className='horizontal-container'>
                     <div className='fundamental-dividend-border-style fundamental-dividend-number'>№</div>
-                    <div className='fundamental-dividend-border-style' style={{width: 30}}></div>
+                    <div className='fundamental-dividend-border-style' style={{width: 23}}></div>
                     <div className='fundamental-dividend-border-style fundamental-dividend-ticker'>Тикер</div>
                     <div className='fundamental-dividend-border-style fundamental-dividend-name'>Наименование</div>
                     <div className='fundamental-dividend-border-style fundamental-dividend-sum'>Сумма, руб.</div>
@@ -43,7 +43,7 @@ export const FundamentalDividend = () => {
                     fundamentalDividendListData.result.items.map((dividend) => (
                         <div className='horizontal-container'>
                             <div className='fundamental-dividend-border-style fundamental-dividend-number' style={{backgroundColor: dividend.colorFill}}>{dividend.number}</div>
-                            <div className='fundamental-dividend-border-style'><Ticker value={dividend.ticker} width={28} height={28} /></div>
+                            <div className='fundamental-dividend-border-style'><Ticker value={dividend.ticker} width={21} height={21} /></div>
                             <div className='fundamental-dividend-border-style fundamental-dividend-ticker' style={{backgroundColor: dividend.colorFill}}>{dividend.ticker}</div>
                             <div className='fundamental-dividend-border-style fundamental-dividend-name' style={{backgroundColor: dividend.colorFill}}>{dividend.name}</div>
                             <div 
