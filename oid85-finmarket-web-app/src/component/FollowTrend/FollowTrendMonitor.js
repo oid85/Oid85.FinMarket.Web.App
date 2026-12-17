@@ -16,8 +16,7 @@ export const FollowTrendMonitor = () => {
     const strategyVersions = [
         'ShareWeekUltimateSmoother',
         'EtfWeekUltimateSmoother',
-        'FutureWeekUltimateSmoother',
-        'WeekUltimateSmoother'
+        'FutureWeekUltimateSmoother'
     ]
 
     const dispatch = useDispatch()
