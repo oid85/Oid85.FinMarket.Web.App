@@ -1,7 +1,9 @@
 import React, { useEffect } from 'react'
 import {useDispatch, useSelector} from 'react-redux'
 import { 
-    sagaShareLifePortfolioPositionList
+    fetchCurrentPortfolioPosition,
+    sagaShareLifePortfolioPositionList,
+    showEditPortfolioPositionModal
 } from '../../redux/actions/portfolioActions'
 import { 
     fetchOrderField
@@ -14,6 +16,7 @@ import { CONSTANTS } from '../../constants'
 import { LifePortfolioTotalSum } from './LifePortfolioTotalSum'
 import { LifePortfolioYieldMetric } from './LifePortfolioYieldMetric'
 import { LifePortfolioEquityDiagram } from './LifePortfolioEquityDiagram'
+import { EditPortfolioPositionModal } from './EditPortfolioPositionModal'
 
 export const ShareLifePortfolio = () => {
     
@@ -119,7 +122,14 @@ export const ShareLifePortfolio = () => {
                             <div className='life-portfolio-border-style life-portfolio-month-delta' style={{backgroundColor: portfolioPosition.colorFill, color: textColor(portfolioPosition.monthDeltaPercent)}}>{`${formatNumber(portfolioPosition.monthDeltaPercent)} %`}</div>  
                             <div className='life-portfolio-border-style life-portfolio-recommendation' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.recommendation}</div>  
                             <div className='life-portfolio-border-style life-portfolio-size' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.size)} шт`}</div>  
-                            <div className='life-portfolio-border-style life-portfolio-life-size' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.lifeSize)} шт`}</div>  
+                            <div 
+                                className='life-portfolio-border-style life-portfolio-life-size' 
+                                style={{backgroundColor: portfolioPosition.colorFill}}
+                                onDoubleClick={() => {
+                                    dispatch(fetchCurrentPortfolioPosition({ ticker: portfolioPosition.ticker, size: portfolioPosition.lifeSize }))
+                                    dispatch(showEditPortfolioPositionModal())
+                                }}
+                                >{`${formatNumber(portfolioPosition.lifeSize)} шт`}</div>  
                             <div className='life-portfolio-border-style life-portfolio-delta-text' style={{backgroundColor: portfolioPosition.colorFill}}>{portfolioPosition.deltaText}</div>  
                             <div className='life-portfolio-border-style life-portfolio-cost' style={{backgroundColor: portfolioPosition.colorFill}}>{`${formatNumber(portfolioPosition.cost)} руб`}</div>  
                         </div>
@@ -127,6 +137,7 @@ export const ShareLifePortfolio = () => {
                 }
             </div>
         }
+        <EditPortfolioPositionModal />
         </React.Fragment>                
     )
 }

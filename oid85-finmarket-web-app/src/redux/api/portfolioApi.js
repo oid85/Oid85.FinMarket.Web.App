@@ -8,6 +8,10 @@ export const getShareLifePortfolioPositionListFromApi = async (orderField) => {
     return sendAnalyticPostRequest('share-life-portfolio/position/list', {orderField})
 }
 
+export const editShareLifePortfolioPositionFromApi = async (ticker, size) => {
+    return sendAnalyticPostRequest('share-life-portfolio/position/edit', {ticker, size})
+}
+
 export const getShareMomentumLifePortfolioPositionListFromApi = async (orderField) => {
     return sendAnalyticPostRequest('share-momentum-life-portfolio/position/list', {orderField})
 }
