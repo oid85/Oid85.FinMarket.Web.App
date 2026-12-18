@@ -33,7 +33,7 @@ export const getSevenEtfLifePortfolioPositionListFromApi = async (orderField) =>
 }
 
 export const getLifeSuperPortfolioFromApi = async () => {
-    return sendAnalyticPostRequest('life-super-portfolio/get', {})
+    return sendAnalyticPostRequest('life-super-portfolio/position/list', {})
 }
 
 export const editLifeSuperPortfolioPositionFromApi = async (name, weight) => {

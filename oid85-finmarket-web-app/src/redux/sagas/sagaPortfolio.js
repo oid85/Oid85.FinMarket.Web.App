@@ -112,7 +112,7 @@ function* sagaWorkerLifeSuperPortfolio() {
 
 function* sagaWorkerEditLifeSuperPortfolioPosition() {
     let portfolioPosition = yield select(currentPortfolioPosition)
-    yield call(editShareLifePortfolioPositionFromApi, portfolioPosition.name, portfolioPosition.weight)
+    yield call(editLifeSuperPortfolioPositionFromApi, portfolioPosition.name, portfolioPosition.weight)
     let result = yield call(getLifeSuperPortfolioFromApi)    
     yield put(fetchLifeSuperPortfolio(result))
 }
