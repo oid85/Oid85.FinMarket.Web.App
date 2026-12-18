@@ -26,12 +26,12 @@
 
 .fundamental-dividend-ticker {
     padding: 1px;
-    width: 70px;
+    width: 50px;
 }
 
 .fundamental-dividend-name {
     padding: 1px;
-    width: 350px;
+    width: 250px;
 }
 
 .fundamental-dividend-sector {
@@ -51,7 +51,7 @@
 
 .fundamental-dividend-url {
     padding: 1px;
-    width: 400px;
+    width: 300px;
 }
 
 /*Edit modal*/
