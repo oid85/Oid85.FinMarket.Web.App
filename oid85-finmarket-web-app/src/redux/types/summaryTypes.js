@@ -1,0 +1,3 @@
+export const SAGA_SUMMARY = 'SAGA_SUMMARY_ec5416e0-fde4-4cbe-81e5-3015347b5598'
+
+export const FETCH_SUMMARY = 'FETCH_SUMMARY_4b5a4628-857c-432f-a72c-b15df211fd6f'

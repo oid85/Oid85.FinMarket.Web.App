@@ -13,6 +13,7 @@ import { algoReducer } from './algoReducer'
 import { statArbitrageReducer } from './statArbitrageReducer'
 import { momentumReducer } from './momentumReducer'
 import { followTrendReducer } from './followTrendReducer'
+import { summaryReducer } from './summaryReducer'
 
 export const rootReducer = combineReducers({
     app: appReducer,
@@ -28,5 +29,6 @@ export const rootReducer = combineReducers({
     algo: algoReducer,
     statArbitrage: statArbitrageReducer,
     momentum: momentumReducer,
-	followTrend: followTrendReducer
+	followTrend: followTrendReducer,
+	summary: summaryReducer
 })

@@ -12,6 +12,7 @@ import { MomentumScreen } from '../Screens/MomentumScreen'
 import { FollowTrendScreen } from '../Screens/FollowTrendScreen'
 import { StatArbitrageScreen } from '../Screens/StatArbitrageScreen'
 import { MacroScreen } from '../Screens/MacroScreen'
+import { SummaryScreen } from '../Screens/SummaryScreen'
 
 export const Workspace = () => {
     const alert = useSelector(state => state.app.alert)
@@ -21,6 +22,7 @@ export const Workspace = () => {
             {alert && <Alert text={alert} />}
             <Tabs>
                 <TabList>
+                    <Tab title='Сводный экран'>Сводный экран</Tab>
                     <Tab title='Динамика'>Динамика</Tab>
                     <Tab title='Портфель Life'>Портфель Life</Tab>
                     <Tab title='Моментум'>Моментум</Tab>
@@ -31,6 +33,9 @@ export const Workspace = () => {
                     <Tab title='Статистический арбитраж'>Стат. арбитраж</Tab>
                     <Tab title='Макро'>Макро</Tab>
                 </TabList>
+                <TabPanel>
+                    <SummaryScreen />                    
+                </TabPanel>                
                 <TabPanel>
                     <DynamicScreen />                    
                 </TabPanel>

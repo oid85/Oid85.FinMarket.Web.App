@@ -16,8 +16,6 @@ export const CompareBenchmark = () => {
         dispatch(sagaCompareBenchmark())
     }, [])
 
-    console.log(compareBenchmarkData.result)
-
     return (
         <React.Fragment>
         {
