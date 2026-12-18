@@ -9,6 +9,7 @@ import {
     SAGA_LIFE_SUPER_PORTFOLIO,
     SAGA_PORTFOLIO_BACKTEST,
     SAGA_EDIT_SHARE_LIFE_PORTFOLIO_POSITION,
+    SAGA_EDIT_LIFE_SUPER_PORTFOLIO_POSITION,
 
     FETCH_BOND_LIFE_PORTFOLIO_POSITION_LIST,
     FETCH_SHARE_LIFE_PORTFOLIO_POSITION_LIST,
@@ -37,6 +38,7 @@ export const sagaLifeSuperPortfolio                         = () => { return { t
 export const sagaPortfolioBacktest                          = () => { return { type: SAGA_PORTFOLIO_BACKTEST }}
 
 export const sagaEditShareLifePortfolioPosition             = () => { return { type: SAGA_EDIT_SHARE_LIFE_PORTFOLIO_POSITION }}
+export const sagaEditLifeSuperPortfolioPosition             = () => { return { type: SAGA_EDIT_LIFE_SUPER_PORTFOLIO_POSITION }}
 
 export const fetchBondLifePortfolioPositionList             = (data) => { return { type: FETCH_BOND_LIFE_PORTFOLIO_POSITION_LIST, payload: data }}
 export const fetchShareLifePortfolioPositionList            = (data) => { return { type: FETCH_SHARE_LIFE_PORTFOLIO_POSITION_LIST, payload: data }}

@@ -36,6 +36,10 @@ export const getLifeSuperPortfolioFromApi = async () => {
     return sendAnalyticPostRequest('life-super-portfolio/get', {})
 }
 
+export const editLifeSuperPortfolioPositionFromApi = async (name, weight) => {
+    return sendAnalyticPostRequest('life-super-portfolio/position/edit', {name, weight})
+}
+
 export const getPortfolioBacktestFromApi = async (portfolioName) => {
     return sendAnalyticPostRequest('portfolio/backtest', {portfolioName})
 }

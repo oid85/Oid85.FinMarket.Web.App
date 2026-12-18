@@ -51,6 +51,11 @@
     width: 240px;
 }
 
+.life-portfolio-broker-name {
+    padding: 1px;
+    width: 100px;
+}
+
 .life-portfolio-emitent-name {
     padding: 1px;
     width: 200px;
@@ -149,6 +154,11 @@
 .life-portfolio-life-cost {
     padding: 1px;
     width: 150px;
+}
+
+.life-portfolio-free-money {
+    padding: 1px;
+    width: 100px;
 }
 
 .life-portfolio-metric {     

@@ -20,7 +20,8 @@ import {
     SAGA_SEVEN_ETF_LIFE_PORTFOLIO_POSITION_LIST,
     SAGA_LIFE_SUPER_PORTFOLIO,
     SAGA_PORTFOLIO_BACKTEST,
-    SAGA_EDIT_SHARE_LIFE_PORTFOLIO_POSITION
+    SAGA_EDIT_SHARE_LIFE_PORTFOLIO_POSITION,
+    SAGA_EDIT_LIFE_SUPER_PORTFOLIO_POSITION
 } from '../types/portfolioTypes'
 import {
     getBondLifePortfolioPositionListFromApi,
@@ -32,7 +33,8 @@ import {
     getSevenEtfLifePortfolioPositionListFromApi,
     getLifeSuperPortfolioFromApi,
     getPortfolioBacktestFromApi,
-    editShareLifePortfolioPositionFromApi
+    editShareLifePortfolioPositionFromApi,
+    editLifeSuperPortfolioPositionFromApi
 } from '../api/portfolioApi'
 
 const currentPortfolioPosition = (state) => state.portfolio.currentPortfolioPosition
@@ -50,6 +52,7 @@ export function* sagaWatcherPortfolio() {
     yield takeEvery(SAGA_LIFE_SUPER_PORTFOLIO, sagaWorkerLifeSuperPortfolio)
     yield takeEvery(SAGA_PORTFOLIO_BACKTEST, sagaWorkerPortfolioBacktest)
     yield takeEvery(SAGA_EDIT_SHARE_LIFE_PORTFOLIO_POSITION, sagaWorkerEditShareLifePortfolioPosition)
+    yield takeEvery(SAGA_EDIT_LIFE_SUPER_PORTFOLIO_POSITION, sagaWorkerEditLifeSuperPortfolioPosition)
 }
 
 function* sagaWorkerBondLifePortfolioPositionList() {
@@ -103,6 +106,13 @@ function* sagaWorkerSevenEtfLifePortfolioPositionList() {
 }
 
 function* sagaWorkerLifeSuperPortfolio() {    
+    let result = yield call(getLifeSuperPortfolioFromApi)    
+    yield put(fetchLifeSuperPortfolio(result))
+}
+
+function* sagaWorkerEditLifeSuperPortfolioPosition() {
+    let portfolioPosition = yield select(currentPortfolioPosition)
+    yield call(editShareLifePortfolioPositionFromApi, portfolioPosition.name, portfolioPosition.weight)
     let result = yield call(getLifeSuperPortfolioFromApi)    
     yield put(fetchLifeSuperPortfolio(result))
 }
