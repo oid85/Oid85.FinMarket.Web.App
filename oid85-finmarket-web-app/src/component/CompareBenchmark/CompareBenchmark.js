@@ -59,7 +59,10 @@ export const CompareBenchmark = () => {
                 <div className='horizontal-container'>             
                     {
                         compareBenchmarkData.result.data.map((dataItem, index) => (
-                            <div className='compare-benchmark-ticker-cell compare-benchmark-border-style' style={{backgroundColor: dataItem.benchmarkItem.colorFill}}>
+                            <div 
+                                title={`${dataItem.benchmarkItem.ticker}, изм. ${dataItem.benchmarkItem.yield} %`}
+                                className='compare-benchmark-ticker-cell compare-benchmark-border-style' 
+                                style={{backgroundColor: dataItem.benchmarkItem.colorFill}}>
                                 {dataItem.benchmarkItem.ticker}
                             </div>                      
                         ))

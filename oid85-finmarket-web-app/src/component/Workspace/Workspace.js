@@ -22,27 +22,30 @@ export const Workspace = () => {
             <Tabs>
                 <TabList>
                     <Tab title='Динамика'>Динамика</Tab>
-                    <Tab title='Фундаментал'>Фундаментал</Tab>                    
-                    <Tab title='Макро'>Макро</Tab>
                     <Tab title='Портфель Life'>Портфель Life</Tab>
+                    <Tab title='Моментум'>Моментум</Tab>
+					<Tab title='Тренд. след.'>Тренд. след.</Tab>                    
+                    <Tab title='Фундаментал'>Фундаментал</Tab>                                                            
                     <Tab title='Бектест портфеля'>Бэктест</Tab>
                     <Tab title='Алго'>Алго</Tab>
-                    <Tab title='Моментум'>Моментум</Tab>
-					<Tab title='Тренд. след.'>Тренд. след.</Tab>
                     <Tab title='Статистический арбитраж'>Стат. арбитраж</Tab>
+                    <Tab title='Макро'>Макро</Tab>
                 </TabList>
                 <TabPanel>
                     <DynamicScreen />                    
-                </TabPanel>                                                                          
-                <TabPanel>
-                    <FundamentalScreen />
-                </TabPanel>                                                                                                                    
-                <TabPanel>
-                    <MacroScreen />
-                </TabPanel>                    
+                </TabPanel>
                 <TabPanel>
                     <LifePortfolioScreen />
-                </TabPanel>                                      
+                </TabPanel>    
+                <TabPanel>
+                    <MomentumScreen />
+                </TabPanel>   
+                <TabPanel>
+                    <FollowTrendScreen />
+                </TabPanel>                                                                                                       
+                <TabPanel>
+                    <FundamentalScreen />
+                </TabPanel>                                                                                                                                                                             
                 <TabPanel>
                     <PortfolioBacktestScreen />
                 </TabPanel>          
@@ -50,14 +53,11 @@ export const Workspace = () => {
                     <AlgoScreen />
                 </TabPanel>   
                 <TabPanel>
-                    <MomentumScreen />
-                </TabPanel>   
-                <TabPanel>
-                    <FollowTrendScreen />
-                </TabPanel> 
-                <TabPanel>
                     <StatArbitrageScreen />
-                </TabPanel>                                                                                                                
+                </TabPanel>  
+                <TabPanel>
+                    <MacroScreen />
+                </TabPanel>                                                                                                                               
             </Tabs>
         </React.Fragment>
     )    
