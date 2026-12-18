@@ -16,7 +16,7 @@ import { CONSTANTS } from '../../constants'
 import { LifePortfolioTotalSum } from './LifePortfolioTotalSum'
 import { LifePortfolioYieldMetric } from './LifePortfolioYieldMetric'
 import { LifePortfolioEquityDiagram } from './LifePortfolioEquityDiagram'
-import { EditPortfolioPositionModal } from './EditPortfolioPositionModal'
+import { EditSizePortfolioPositionModal } from './EditSizePortfolioPositionModal'
 
 export const ShareLifePortfolio = () => {
     
@@ -137,7 +137,7 @@ export const ShareLifePortfolio = () => {
                 }
             </div>
         }
-        <EditPortfolioPositionModal />
+        <EditSizePortfolioPositionModal />
         </React.Fragment>                
     )
 }

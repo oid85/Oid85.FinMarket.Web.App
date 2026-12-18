@@ -9,7 +9,7 @@ import {
 import 'bootstrap/dist/css/bootstrap.css'
 import './styles.css'
 
-export const EditPortfolioPositionModal = () => {
+export const EditSizePortfolioPositionModal = () => {
     
     const dispatch = useDispatch()
     const currentPortfolioPosition = useSelector(state => state.portfolio.currentPortfolioPosition)
