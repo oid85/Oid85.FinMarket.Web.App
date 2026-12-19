@@ -5,6 +5,7 @@ import {Calendar} from '../Calendar/Calendar'
 import Loader from '../Loader/Loader'
 import { Ticker } from '../Ticker/Ticker'
 import './styles.css'
+import { SummaryMoney } from './SummaryMoney'
 
 export const Summary = () => {
     
@@ -22,8 +23,15 @@ export const Summary = () => {
             !summaryData.result || loading
             ? <Loader/>
             :
-            <div>
-                Summary
+            <div className='summary-container'>
+                <div>Свободные денежные средства</div>
+                <div className='horizontal-container'>
+                {
+                    summaryData.result.portfolios.map((portfolio) => (
+                        <SummaryMoney name={portfolio.description} money={portfolio.money} />
+                    ))
+                }
+                </div>
             </div>       
         }
         </React.Fragment>                
