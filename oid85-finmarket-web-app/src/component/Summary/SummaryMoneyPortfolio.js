@@ -6,7 +6,7 @@ const formatNumber = (num) => {
     return new Intl.NumberFormat('ru-RU').format(num);
   };
 
-export const SummaryMoney = ({name, money}) => {    
+export const SummaryMoneyPortfolio = ({name, money}) => {    
     return (
         <React.Fragment>          
             <div 

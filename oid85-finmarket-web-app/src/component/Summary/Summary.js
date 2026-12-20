@@ -5,7 +5,9 @@ import {Calendar} from '../Calendar/Calendar'
 import Loader from '../Loader/Loader'
 import { Ticker } from '../Ticker/Ticker'
 import './styles.css'
-import { SummaryMoney } from './SummaryMoney'
+import { SummaryBalancePortfolio } from './SummaryBalancePortfolio'
+import { SummaryMoneyPortfolio } from './SummaryMoneyPortfolio'
+import { SummaryStrategyPortfolio } from './SummaryStrategyPortfolio'
 
 export const Summary = () => {
     
@@ -27,11 +29,17 @@ export const Summary = () => {
                 <div>Свободные денежные средства</div>
                 <div className='horizontal-container'>
                 {
-                    summaryData.result.portfolios.map((portfolio) => (
-                        <SummaryMoney name={portfolio.description} money={portfolio.money} />
+                    summaryData.result.summaryMoneyPortfolios.map((summaryMoneyPortfolio) => (
+                        <SummaryMoneyPortfolio name={summaryMoneyPortfolio.description} money={summaryMoneyPortfolio.money} />
                     ))
                 }
                 </div>
+                <SummaryStrategyPortfolio portfolio={summaryData.result.momentum} />
+                <SummaryStrategyPortfolio portfolio={summaryData.result.shareWeekUltimateSmoother} />
+                <SummaryStrategyPortfolio portfolio={summaryData.result.etfWeekUltimateSmoother} />
+                <SummaryBalancePortfolio portfolio={summaryData.result.share} />
+                <SummaryBalancePortfolio portfolio={summaryData.result.sevenEtf} />
+                <SummaryBalancePortfolio portfolio={summaryData.result.threeEtf} />
             </div>       
         }
         </React.Fragment>                
