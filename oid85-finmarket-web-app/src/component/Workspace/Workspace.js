@@ -23,8 +23,8 @@ export const Workspace = () => {
             <Tabs>
                 <TabList>
                     <Tab title='Сводный экран'>Сводный экран</Tab>
-                    <Tab title='Динамика'>Динамика</Tab>
                     <Tab title='Портфель Life'>Портфель Life</Tab>
+                    <Tab title='Динамика'>Динамика</Tab>                    
                     <Tab title='Моментум'>Моментум</Tab>
 					<Tab title='Тренд. след.'>Тренд. след.</Tab>                    
                     <Tab title='Фундаментал'>Фундаментал</Tab>                                                            
@@ -35,13 +35,13 @@ export const Workspace = () => {
                 </TabList>
                 <TabPanel>
                     <SummaryScreen />                    
-                </TabPanel>                
-                <TabPanel>
-                    <DynamicScreen />                    
-                </TabPanel>
+                </TabPanel>      
                 <TabPanel>
                     <LifePortfolioScreen />
-                </TabPanel>    
+                </TabPanel>                            
+                <TabPanel>
+                    <DynamicScreen />                    
+                </TabPanel>  
                 <TabPanel>
                     <MomentumScreen />
                 </TabPanel>   
