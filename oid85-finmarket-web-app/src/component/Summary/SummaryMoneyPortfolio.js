@@ -6,16 +6,16 @@ const formatNumber = (num) => {
     return new Intl.NumberFormat('ru-RU').format(num);
   };
 
-export const SummaryMoneyPortfolio = ({name, money}) => {    
+export const SummaryMoneyPortfolio = ({portfolio}) => {    
     return (
         <React.Fragment>          
             <div 
-                title={name} 
+                title={portfolio.description} 
                 className='summary-money-container summary-border-style' 
-                style={{backgroundColor: CONSTANTS.COLOR_LIGHTGREEN}}
+                style={{backgroundColor: portfolio.colorFill}}
                 >
-                <div className='summary-container summary-money-text'>{name}</div>                 
-                <div className='summary-container summary-money-value'>{`${formatNumber(money)} руб.`}</div>                 
+                <div className='summary-container summary-money-text'>{portfolio.description}</div>                 
+                <div className='summary-container summary-money-value'>{`${formatNumber(portfolio.money)} руб.`}</div>                 
             </div> 
         </React.Fragment>                
     )

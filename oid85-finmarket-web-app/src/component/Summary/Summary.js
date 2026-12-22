@@ -30,7 +30,7 @@ export const Summary = () => {
                 <div className='horizontal-container'>
                 {
                     summaryData.result.summaryMoneyPortfolios.map((summaryMoneyPortfolio) => (
-                        <SummaryMoneyPortfolio name={summaryMoneyPortfolio.description} money={summaryMoneyPortfolio.money} />
+                        <SummaryMoneyPortfolio portfolio={summaryMoneyPortfolio} />
                     ))
                 }
                 </div>
