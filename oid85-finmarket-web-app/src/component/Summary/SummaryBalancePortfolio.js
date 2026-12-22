@@ -16,9 +16,9 @@ export const SummaryBalancePortfolio = ({portfolio}) => {
                 <div className='horizontal-container'>
                 {
                     portfolio.positionTickers.map((positionTicker) => (
-                        <div className='border-style' style={{backgroundColor: CONSTANTS.COLOR_LIGHTGREEN}}>
-                            <div><Ticker value={positionTicker} width={60} height={60} /></div>
-                            <div>{positionTicker}</div>
+                        <div className='border-style' style={{backgroundColor: positionTicker.colorFill}}>
+                            <div><Ticker value={positionTicker.ticker} width={60} height={60} /></div>
+                            <div>{positionTicker.ticker}</div>
                         </div>
                     ))
                 }
