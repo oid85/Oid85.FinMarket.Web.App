@@ -7,6 +7,8 @@ const formatNumber = (num) => {
     return new Intl.NumberFormat('ru-RU').format(num);
   };
 
+const tickerSize = 50
+
 export const SummaryStrategyPortfolio = ({portfolio}) => {    
     return (
         <React.Fragment>          
@@ -17,9 +19,9 @@ export const SummaryStrategyPortfolio = ({portfolio}) => {
                 {
                     portfolio.positionTickers.map((positionTicker) => (
                         <div>
-                            <div className='summary-border-style'><Ticker value={positionTicker.ticker} width={100} height={100} /></div>
+                            <div className='summary-border-style'><Ticker value={positionTicker.ticker} width={tickerSize} height={tickerSize} /></div>
                             <div className='summary-border-style' style={{backgroundColor: positionTicker.colorFill}}>
-                                <div>{positionTicker.ticker}</div>
+                                <div className='summary-position-text'>{positionTicker.ticker}</div>
                             </div>
                         </div>                        
                     ))
@@ -30,10 +32,10 @@ export const SummaryStrategyPortfolio = ({portfolio}) => {
                 {
                     portfolio.signals.map((signal) => (
                         <div>
-                            <div className='summary-border-style'><Ticker value={signal.ticker} width={100} height={100} /></div>
+                            <div className='summary-border-style'><Ticker value={signal.ticker} width={tickerSize} height={tickerSize} /></div>
                             <div className='summary-border-style' style={{backgroundColor: signal.colorFill}}>
-                                <div>{signal.ticker}</div>
-                                <div>{`изм. ${signal.delta} %`}</div>
+                                <div className='summary-position-text'>{signal.ticker}</div>
+                                <div className='summary-position-text'>{`${signal.delta} %`}</div>
                             </div>
                         </div>
                     ))

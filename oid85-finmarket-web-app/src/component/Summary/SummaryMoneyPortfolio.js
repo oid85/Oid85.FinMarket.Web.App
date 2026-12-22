@@ -15,6 +15,7 @@ export const SummaryMoneyPortfolio = ({portfolio}) => {
                 style={{backgroundColor: portfolio.colorFill}}
                 >
                 <div className='summary-container summary-money-text'>{portfolio.description}</div>                 
+                <div className='summary-container summary-money-value'>{`${formatNumber(portfolio.totalSum)} руб.`}</div>
                 <div className='summary-container summary-money-value'>{`${formatNumber(portfolio.money)} руб.`}</div>                 
             </div> 
         </React.Fragment>                
