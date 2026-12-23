@@ -34,13 +34,19 @@ export const Summary = () => {
                     ))
                 }
                 </div>
-                <SummaryStrategyPortfolio portfolio={summaryData.result.momentum} />
-                <SummaryStrategyPortfolio portfolio={summaryData.result.shareWeekUltimateSmoother} />
-                <SummaryStrategyPortfolio portfolio={summaryData.result.etfWeekUltimateSmoother} />
-                <SummaryBalancePortfolio portfolio={summaryData.result.share} />
-                <SummaryBalancePortfolio portfolio={summaryData.result.sevenEtf} />
-                <SummaryBalancePortfolio portfolio={summaryData.result.threeEtf} />
-            </div>       
+                <div className='horizontal-container'>
+                    <div>
+                        <SummaryStrategyPortfolio portfolio={summaryData.result.momentum} />
+                        <SummaryStrategyPortfolio portfolio={summaryData.result.shareWeekUltimateSmoother} />
+                        <SummaryStrategyPortfolio portfolio={summaryData.result.etfWeekUltimateSmoother} />
+                    </div> 
+                    <div>
+                        <SummaryBalancePortfolio portfolio={summaryData.result.share} />
+                        <SummaryBalancePortfolio portfolio={summaryData.result.sevenEtf} />
+                        <SummaryBalancePortfolio portfolio={summaryData.result.threeEtf} />
+                    </div>
+                </div>
+            </div>
         }
         </React.Fragment>                
     )
