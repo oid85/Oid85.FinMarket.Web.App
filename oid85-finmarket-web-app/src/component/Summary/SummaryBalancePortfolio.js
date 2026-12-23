@@ -13,12 +13,12 @@ export const SummaryBalancePortfolio = ({portfolio}) => {
     return (
         <React.Fragment>          
             <div>
-                <div className='summary-container'><h5>{portfolio.description}</h5></div>
+                <div className='summary-container'><h6>{portfolio.description}</h6></div>
                 <div>Текущие позиции</div>
                 <div className='horizontal-container'>
                 {
                     portfolio.positionTickers.map((positionTicker) => (
-                        <div>
+                        <div title={positionTicker.name}>
                             <div className='summary-border-style'><Ticker value={positionTicker.ticker} width={tickerSize} height={tickerSize} /></div>
                             <div className='summary-border-style' style={{backgroundColor: positionTicker.colorFill}}>
                                 <div className='summary-position-text'>{positionTicker.ticker}</div>
