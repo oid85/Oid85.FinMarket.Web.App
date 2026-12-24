@@ -1,5 +1,4 @@
 import React from 'react'
-import { CONSTANTS } from '../../constants'
 import './styles.css'
 
 const formatNumber = (num) => {
@@ -16,7 +15,9 @@ export const SummaryMoneyPortfolio = ({portfolio}) => {
                 >
                 <div className='summary-container summary-money-text'>{portfolio.description}</div>                 
                 <div className='summary-container summary-money-value'>{`${formatNumber(portfolio.totalSum)} руб.`}</div>
-                <div className='summary-container summary-money-value'>{`${formatNumber(portfolio.money)} руб.`}</div>                 
+                {
+                    portfolio.money == 0 ? <div></div> : <div className='summary-container summary-money-value'>{`${formatNumber(portfolio.money)} руб.`}</div>
+                }
             </div> 
         </React.Fragment>                
     )
