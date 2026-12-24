@@ -16,9 +16,10 @@ import { MomentumDeltaPriceDiagram } from './MomentumDeltaPriceDiagram'
 export const MomentumMonitor = () => {
     
     const strategyVersions = [
-        'LifeShareClassic', 
+        'ShareClassic', 
         'EtfClassic',
-        'ShareContinuous'
+        'ShareContinuous',
+        'EtfContinuous'
     ]
 
     const dispatch = useDispatch()

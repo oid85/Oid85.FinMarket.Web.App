@@ -13,7 +13,7 @@ const initialState = {
     momentumTerminalData: {},
     momentumBacktestResultData: {},
     momentumPortfolioTotalSum: 0,
-    momentumVersion: 'LifeShareClassic',
+    momentumVersion: 'ShareClassic',
     editMomentumPortfolioTotalSumModalIsOpened: false
 }
 
