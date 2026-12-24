@@ -39,7 +39,7 @@ export const CompareBenchmark = () => {
                                 {
                                     dataItem.moreItems.map((moreItem) => (
                                         <div 
-                                            title={`${moreItem.ticker}, изм. ${moreItem.yield} %, лучше индекса на ${moreItem.deltaYieldBenchmark} %`}
+                                            title={`${moreItem.date}, ${moreItem.ticker}, изм. ${moreItem.yield} %, лучше индекса на ${moreItem.deltaYieldBenchmark} %`}
                                             className='compare-benchmark-ticker-cell compare-benchmark-border-style' 
                                             style={{backgroundColor: moreItem.colorFill}}>
                                             <div className='horizontal-container'>
@@ -58,7 +58,7 @@ export const CompareBenchmark = () => {
                     {
                         compareBenchmarkData.result.data.map((dataItem, index) => (
                             <div 
-                                title={`${dataItem.benchmarkItem.ticker}, изм. ${dataItem.benchmarkItem.yield} %`}
+                                title={`${dataItem.benchmarkItem.date}, ${dataItem.benchmarkItem.ticker}, изм. ${dataItem.benchmarkItem.yield} %`}
                                 className='compare-benchmark-ticker-cell compare-benchmark-border-style' 
                                 style={{backgroundColor: dataItem.benchmarkItem.colorFill}}>
                                 {dataItem.benchmarkItem.ticker}
@@ -73,7 +73,7 @@ export const CompareBenchmark = () => {
                                 {
                                     dataItem.lessItems.map((lessItem) => (
                                         <div 
-                                            title={`${lessItem.ticker}, изм. ${lessItem.yield} %, хуже индекса на ${lessItem.deltaYieldBenchmark} %`}
+                                            title={`${lessItem.date}, ${lessItem.ticker}, изм. ${lessItem.yield} %, хуже индекса на ${lessItem.deltaYieldBenchmark} %`}
                                             className='compare-benchmark-ticker-cell compare-benchmark-border-style' 
                                             style={{backgroundColor: lessItem.colorFill}}>
                                             <div className='horizontal-container'>
