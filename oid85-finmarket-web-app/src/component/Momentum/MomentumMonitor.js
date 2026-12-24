@@ -17,7 +17,8 @@ export const MomentumMonitor = () => {
     
     const strategyVersions = [
         'LifeShareClassic', 
-        'EtfClassic'
+        'EtfClassic',
+        'ShareContinuous'
     ]
 
     const dispatch = useDispatch()
