@@ -1,0 +1,29 @@
+.horizontal-container {
+    flex: 1;
+    display: flex;
+    flex-direction: row;    
+}
+
+.vertical-container {
+    flex: 1;
+    display: flex;
+    flex-direction: column;    
+}
+
+.compare-sma-border-style {
+    border: 1px solid #000;     
+    margin: 1px;  
+}
+
+.compare-sma-calendar-cell {
+    text-align: left;    
+    height: 52px;
+    width: 58px;
+    font-size: 12px;    
+}
+
+.compare-sma-ticker-cell {
+    text-align: left;    
+    width: 58px;
+    font-size: 10px;    
+}

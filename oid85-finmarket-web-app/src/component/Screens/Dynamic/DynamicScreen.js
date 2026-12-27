@@ -7,6 +7,7 @@ import '../styles.css'
 import { TrendDynamicScreen } from './TrendDynamicScreen'
 import { WeekTrendDeltaScreen } from './WeekTrendDeltaScreen'
 import { CompareBenchmarkScreen } from './CompareBenchmarkScreen'
+import { CompareSmaScreen } from './CompareSmaScreen'
 
 export const DynamicScreen = () => {
     const alert = useSelector(state => state.app.alert)
@@ -17,18 +18,22 @@ export const DynamicScreen = () => {
             <Tabs>
                 <TabList>
                     <Tab title='Сравнение с индексом'>Сравнение с индексом</Tab>
+					<Tab title='Сравнение с SMA200'>Сравнение с SMA200</Tab>
                     <Tab title='Динамика по дням'>Динамика по дням</Tab>
                     <Tab title='Динамика по неделям'>Динамика по неделям</Tab>                    
                 </TabList>
                 <TabPanel>
                     <CompareBenchmarkScreen />
-                </TabPanel>                 
+                </TabPanel>  
+                <TabPanel>
+                    <CompareSmaScreen />
+                </TabPanel>
                 <TabPanel>
                     <TrendDynamicScreen />                                        
                 </TabPanel>    
                 <TabPanel>
                     <WeekTrendDeltaScreen />
-                </TabPanel>                                                                                                                                                    
+                </TabPanel>
             </Tabs>
         </React.Fragment>
     )     
