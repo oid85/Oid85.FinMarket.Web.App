@@ -11,13 +11,6 @@ import './styles.css'
 import { EditFundamentalParameterModal } from './EditFundamentalParameterModal'
 import { CONSTANTS } from '../../constants'
 
-const GetColorEmitent = (fillData) => {
-    if (!fillData) { return CONSTANTS.COLOR_WHITE }
-    if (fillData) { return CONSTANTS.COLOR_LIGHTGREEN }    
-
-    return CONSTANTS.COLOR_WHITE
-}
-
 export const FundamentalParameterList = () => {
     
     const dispatch = useDispatch()
@@ -37,7 +30,7 @@ export const FundamentalParameterList = () => {
             <div className='fundamental-parameter-container'>                
                 {
                     fundamentalParameterListData.result.fundamentalParameters.map((fundamentalParameter) => (
-                        <div style={{backgroundColor: GetColorEmitent(fundamentalParameter.fillData)}}>
+                        <div>
                             <div className='horizontal-container'>
                                 <div className='ticker-header-cell fundamental-parameter-border-style'>Компания</div>
                                 <div className='score-header-cell fundamental-parameter-border-style'>Score</div>                              
