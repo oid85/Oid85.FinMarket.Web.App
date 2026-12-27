@@ -11,14 +11,6 @@ import './styles.css'
 import { EditFundamentalParameterModal } from './EditFundamentalParameterModal'
 import { CONSTANTS } from '../../constants'
 
-const benchmarkChangeColor = (value) => {
-    if (!value) { return CONSTANTS.COLOR_WHITE }
-    if (value > 0) { return CONSTANTS.COLOR_GREEN }
-    if (value < 0) { return CONSTANTS.COLOR_RED }
-
-    return CONSTANTS.COLOR_WHITE
-}
-
 const GetColorEmitent = (fillData) => {
     if (!fillData) { return CONSTANTS.COLOR_WHITE }
     if (fillData) { return CONSTANTS.COLOR_LIGHTGREEN }    
@@ -48,8 +40,7 @@ export const FundamentalParameterList = () => {
                         <div style={{backgroundColor: GetColorEmitent(fundamentalParameter.fillData)}}>
                             <div className='horizontal-container'>
                                 <div className='ticker-header-cell fundamental-parameter-border-style'>Компания</div>
-                                <div className='score-header-cell fundamental-parameter-border-style'>Score</div>
-                                <div className='mcftr-change-header-cell fundamental-parameter-border-style'>MCFTR изм. (лучше/хуже индекса)</div>                                
+                                <div className='score-header-cell fundamental-parameter-border-style'>Score</div>                              
                                 <div className='year-header-cell fundamental-parameter-border-style'>Год</div>                    
                                 <div className='number-shares-header-cell fundamental-parameter-border-style'>Кол-во акций, млн.</div>
                                 <div className='pe-header-cell fundamental-parameter-border-style'>P / E</div>
@@ -75,8 +66,7 @@ export const FundamentalParameterList = () => {
                                 <div className='fcf-header-cell fundamental-parameter-border-style'>FCF, млрд. руб.</div>
                                 <div className='dividend-header-cell fundamental-parameter-border-style'>ДД, руб</div>
                                 <div className='dividend-yield-header-cell fundamental-parameter-border-style'>ДД, %</div>
-                                <div className='price-header-cell fundamental-parameter-border-style'>Цена акции, руб.</div>
-                                <div className='delta-min-max-header-cell fundamental-parameter-border-style'>Изм. мин-макс, %</div>                    
+                                <div className='price-header-cell fundamental-parameter-border-style'>Цена акции, руб.</div>                  
                             </div>                            
                             <div className='horizontal-container'>
                                 <div title={fundamentalParameter.concept} className='fundamental-parameter-border-style emitent-cell'>
@@ -109,10 +99,7 @@ export const FundamentalParameterList = () => {
                                     <div className='horizontal-container'>
                                         <div title={fundamentalParameter.score.dividendAristocrat.description} className='fundamental-parameter-border-style score-cell' style={{backgroundColor: fundamentalParameter.score.dividendAristocrat.colorFill}}>DA</div>
                                     </div>                                    
-                                </div>
-                                <div>
-                                    <div className='fundamental-parameter-border-style mcftr-change-cell' style={{backgroundColor: benchmarkChangeColor(fundamentalParameter.benchmarkChange)}}>{`${fundamentalParameter.benchmarkChange} %`}</div>
-                                </div>                                                                                   
+                                </div>                                                                                 
                                 <div>
                                     {
                                         fundamentalParameter.periods.map((item) => (
@@ -414,16 +401,7 @@ export const FundamentalParameterList = () => {
                                                 >{item}</div>
                                         ))                                        
                                     }
-                                </div>
-                                <div>
-                                    {
-                                        fundamentalParameter.deltaMinMax.map((item, index) => (
-                                            <div title={item.description} className='fundamental-parameter-border-style delta-min-max-cell' 
-                                                style={{backgroundColor: item.colorFill}}
-                                                >{item.value}</div>
-                                        ))                                        
-                                    }
-                                </div>                                                                                                                                                                                                                                                                                                                                                                                                                                                                
+                                </div>                                                                                                                                                                                                                                                                                                                                                                                                                                                               
                             </div>                        
                         </div>
                     ))
