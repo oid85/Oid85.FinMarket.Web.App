@@ -16,12 +16,11 @@
 }
 
 .week-trend-delta-corner-cell {    
-    width: 191px;    
+    width: 133px;    
 }
 
 .week-trend-delta-calendar-cell {
     text-align: left;    
-    height: 77px;
     width: 87px;
     font-size: 14px; 
     padding: .5px;
@@ -32,29 +31,18 @@
 }
 
 .week-trend-delta-instrument-ticker-cell { 
-    font-size: 14px;   
-}
-
-.week-trend-delta-instrument-name-cell {
-    font-size: 10px;  
+    font-size: 14px;
+    width: 100px;   
 }
 
 .week-trend-delta-value-cell {  
-    height: 40px;
     width: 86px;  
-    font-size: 12px;
-    text-align: center; 
-}
-
-.week-trend-delta-price-cell {  
-    width: 86px;  
-    font-size: 10px;
     text-align: center; 
 }
 
 .week-trend-delta-delta-cell {  
     width: 86px;  
-    font-size: 16px;
+    font-size: 14px;
     text-align: center;
 }
 
