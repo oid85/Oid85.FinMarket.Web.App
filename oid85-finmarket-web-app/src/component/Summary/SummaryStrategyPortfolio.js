@@ -7,7 +7,7 @@ const formatNumber = (num) => {
     return new Intl.NumberFormat('ru-RU').format(num);
   };
 
-const tickerSize = 40
+const tickerSize = 38
 
 export const SummaryStrategyPortfolio = ({portfolio}) => {    
     return (
