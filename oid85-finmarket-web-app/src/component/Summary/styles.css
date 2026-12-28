@@ -16,7 +16,7 @@
 }
 
 .summary-container {     
-    font-size: 14px; 
+    font-size: 12px; 
 }
 
 .summary-money-container {     
@@ -25,13 +25,13 @@
 }
 
 .summary-money-text {     
-    font-size: 14px; 
+    font-size: 12px; 
 }
 
 .summary-money-value {     
-    font-size: 16px; 
+    font-size: 14px; 
 }
 
 .summary-position-text {     
-    font-size: 12px; 
+    font-size: 9px; 
 }
