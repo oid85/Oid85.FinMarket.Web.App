@@ -33,7 +33,7 @@ export const FundamentalParameterList = () => {
                         <div>
                             <div className='horizontal-container'>
                                 <div className='ticker-header-cell fundamental-parameter-border-style'>Компания</div>
-                                <div className='score-header-cell fundamental-parameter-border-style'>Score</div>                              
+                                <div className='score-header-cell fundamental-parameter-border-style'>Рейтинг</div>                              
                                 <div className='year-header-cell fundamental-parameter-border-style'>Год</div>                    
                                 <div title='Кол-во акций (Free Float), млн.' className='number-shares-header-cell fundamental-parameter-border-style'>FF</div>
                                 <div className='pe-header-cell fundamental-parameter-border-style'>P / E</div>
