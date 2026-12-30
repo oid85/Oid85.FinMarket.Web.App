@@ -35,7 +35,7 @@ export const FundamentalParameterList = () => {
                                 <div className='ticker-header-cell fundamental-parameter-border-style'>Компания</div>
                                 <div className='score-header-cell fundamental-parameter-border-style'>Score</div>                              
                                 <div className='year-header-cell fundamental-parameter-border-style'>Год</div>                    
-                                <div className='number-shares-header-cell fundamental-parameter-border-style'>Кол-во акций, млн.</div>
+                                <div title='Кол-во акций (Free Float), млн.' className='number-shares-header-cell fundamental-parameter-border-style'>FF</div>
                                 <div className='pe-header-cell fundamental-parameter-border-style'>P / E</div>
                                 <div className='pbv-header-cell fundamental-parameter-border-style'>P / BV</div>
                                 <div className='roa-header-cell fundamental-parameter-border-style'>ROA, %</div>
@@ -44,22 +44,21 @@ export const FundamentalParameterList = () => {
                                 <div className='netdebt-ebitda-header-cell fundamental-parameter-border-style'>ND / EBITDA</div>
                                 <div className='debt-ratio-header-cell fundamental-parameter-border-style'>Debt Ratio</div>
                                 <div className='debt-equity-header-cell fundamental-parameter-border-style'>Debt Equity</div>
-                                <div className='ebitda-revenue-header-cell fundamental-parameter-border-style'>EBITDA / Выруч.</div>
-                                <div className='own-cap-num-header-cell fundamental-parameter-border-style'>Соб. кап. / Кол-во акций</div>
-                                <div className='marketcap-header-cell fundamental-parameter-border-style'>Капит-ция, млрд. руб.</div>
+                                <div title='EBITDA / Выручка' className='ebitda-revenue-header-cell fundamental-parameter-border-style'>EBITDA / Rev</div>
+                                <div title='Собственный капитал / Кол-во акций' className='own-cap-num-header-cell fundamental-parameter-border-style'>Equity / FF</div>
+                                <div title='Капит-ция, млрд. руб.' className='marketcap-header-cell fundamental-parameter-border-style'>MCap</div>
                                 <div className='ev-header-cell fundamental-parameter-border-style'>EV, млрд. руб.</div>
                                 <div className='ebitda-header-cell fundamental-parameter-border-style'>EBITDA, млрд. руб.</div>
-                                <div title='Собственный капитал, млрд. руб.' className='own-capital-header-cell fundamental-parameter-border-style'>Соб. кап., млрд. руб.</div>
-                                <div className='assets-header-cell fundamental-parameter-border-style'>Активы, млрд. руб.</div>
-                                <div className='liabilities-header-cell fundamental-parameter-border-style'>Обяз-ва, млрд. руб.</div>
-                                <div className='netdebt-header-cell fundamental-parameter-border-style'>Чистый долг, млрд. руб.</div>
-                                <div className='revenue-header-cell fundamental-parameter-border-style'>Выручка, млрд. руб.</div>
-                                <div title='Чистая прибыль (чист. опер. доход), млрд. руб.' className='netprofit-header-cell fundamental-parameter-border-style'>ЧП, млрд. руб.</div>
+                                <div title='Собственный капитал, млрд. руб.' className='own-capital-header-cell fundamental-parameter-border-style'>Equity</div>
+                                <div title='Активы, млрд. руб.' className='assets-header-cell fundamental-parameter-border-style'>Assets</div>
+                                <div title='Обяз-ва, млрд. руб.' className='liabilities-header-cell fundamental-parameter-border-style'>Liabilities</div>
+                                <div title='Чистый долг, млрд. руб.' className='netdebt-header-cell fundamental-parameter-border-style'>ND</div>
+                                <div title='Выручка, млрд. руб.' className='revenue-header-cell fundamental-parameter-border-style'>Revenue</div>
+                                <div title='Чистая прибыль (чист. опер. доход), млрд. руб.' className='netprofit-header-cell fundamental-parameter-border-style'>NP</div>
                                 <div className='eps-header-cell fundamental-parameter-border-style'>EPS, руб.</div>
                                 <div className='fcf-header-cell fundamental-parameter-border-style'>FCF, млрд. руб.</div>
                                 <div className='dividend-header-cell fundamental-parameter-border-style'>ДД, руб</div>
-                                <div className='dividend-yield-header-cell fundamental-parameter-border-style'>ДД, %</div>
-                                <div className='price-header-cell fundamental-parameter-border-style'>Цена акции, руб.</div>                  
+                                <div className='dividend-yield-header-cell fundamental-parameter-border-style'>ДД, %</div>         
                             </div>                            
                             <div className='horizontal-container'>
                                 <div title={fundamentalParameter.concept} className='fundamental-parameter-border-style emitent-cell'>
@@ -385,16 +384,7 @@ export const FundamentalParameterList = () => {
                                                 >{item.value}</div>
                                         ))                                        
                                     }
-                                </div>
-                                <div>
-                                    {
-                                        fundamentalParameter.price.map((item, index) => (
-                                            <div className='fundamental-parameter-border-style price-cell' 
-                                                style={{backgroundColor: '#fff'}}
-                                                >{item}</div>
-                                        ))                                        
-                                    }
-                                </div>                                                                                                                                                                                                                                                                                                                                                                                                                                                               
+                                </div>                                                                                                                                                                                                                                                                                                                                                                                                                                                              
                             </div>                        
                         </div>
                     ))
