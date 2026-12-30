@@ -23,7 +23,57 @@ export const CompareSma = () => {
             ? <Loader/>
             :
             <div>
-                                            
+                <div className='horizontal-container'>             
+                    {
+                        compareSmaData.result.data.map((dataItem, index) => (
+                            <div className='compare-sma-calendar-cell compare-sma-border-style'>
+                                <Calendar key = {index} date = {dataItem.date} />
+                            </div>                    
+                        ))
+                    }             
+                </div>
+                <div className='horizontal-container'>             
+                    {
+                        compareSmaData.result.data.map((dataItem, index) => (
+                            <div>
+                                {
+                                    dataItem.moreItems.map((moreItem) => (
+                                        <div 
+                                            title={`${moreItem.date}, ${moreItem.ticker}`}
+                                            className='compare-sma-ticker-cell compare-sma-border-style' 
+                                            style={{backgroundColor: moreItem.colorFill}}>
+                                            <div className='horizontal-container'>
+                                                <div><Ticker value={moreItem.ticker} width={18} height={18} /></div>
+                                                <div>{moreItem.ticker}</div>
+                                            </div>
+                                        </div>
+                                    ))
+                                }
+                            </div>                    
+                        ))
+                    }             
+                </div>  
+                <div className='horizontal-container'>             
+                    {
+                        compareSmaData.result.data.map((dataItem, index) => (
+                            <div>
+                                {
+                                    dataItem.lessItems.map((lessItem) => (
+                                        <div 
+                                            title={`${lessItem.date}, ${lessItem.ticker}`}
+                                            className='compare-sma-ticker-cell compare-sma-border-style' 
+                                            style={{backgroundColor: lessItem.colorFill}}>
+                                            <div className='horizontal-container'>
+                                                <div><Ticker value={lessItem.ticker} width={18} height={18} /></div>
+                                                <div>{lessItem.ticker}</div>
+                                            </div>
+                                        </div>
+                                    ))
+                                }
+                            </div>                   
+                        ))
+                    }             
+                </div>                                             
             </div>       
         }
         </React.Fragment>                
