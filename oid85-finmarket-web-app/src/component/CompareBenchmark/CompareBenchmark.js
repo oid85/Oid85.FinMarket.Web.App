@@ -45,7 +45,6 @@ export const CompareBenchmark = () => {
                                             <div className='horizontal-container'>
                                                 <div><Ticker value={moreItem.ticker} width={18} height={18} /></div>
                                                 <div>{moreItem.ticker}</div>
-                                                <div hidden>{`${moreItem.deltaYieldBenchmark} %`}</div>
                                             </div>
                                         </div>
                                     ))
@@ -79,7 +78,6 @@ export const CompareBenchmark = () => {
                                             <div className='horizontal-container'>
                                                 <div><Ticker value={lessItem.ticker} width={18} height={18} /></div>
                                                 <div>{lessItem.ticker}</div>
-                                                <div hidden>{`${lessItem.deltaYieldBenchmark} %`}</div>
                                             </div>
                                         </div>
                                     ))
