@@ -35,7 +35,7 @@ export const SummaryStrategyPortfolio = ({portfolio}) => {
                             <div className='summary-border-style'><Ticker value={signal.ticker} width={tickerSize} height={tickerSize} /></div>
                             <div className='summary-border-style' style={{backgroundColor: signal.colorFill}}>
                                 <div className='summary-position-text'>{signal.ticker}</div>
-                                <div className='summary-position-text'>{`${signal.delta} %`}</div>
+                                <div hidden className='summary-position-text'>{`${signal.delta} %`}</div>
                             </div>
                         </div>
                     ))
