@@ -21,7 +21,12 @@
 
 .summary-money-container {     
     padding: 1px; 
-    width: 205px;
+    width: 270px;
+}
+
+.summary-portfolio-container {     
+    padding: 1px; 
+    width: 950px;
 }
 
 .summary-money-text {     

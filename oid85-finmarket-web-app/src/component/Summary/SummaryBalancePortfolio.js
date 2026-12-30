@@ -12,7 +12,7 @@ const tickerSize = 38
 export const SummaryBalancePortfolio = ({portfolio}) => {    
     return (
         <React.Fragment>          
-            <div className='summary-border-style' style={{backgroundColor: CONSTANTS.COLOR_LIGHTGREEN}}>
+            <div className='summary-portfolio-container summary-border-style' style={{backgroundColor: CONSTANTS.COLOR_LIGHTGREEN}}>
                 <div className='summary-container'><h6>{portfolio.description}</h6></div>
                 <div>Текущие позиции</div>
                 <div className='horizontal-container'>
