@@ -38,6 +38,7 @@ export const Summary = () => {
                         <SummaryStrategyPortfolio portfolio={summaryData.result.momentum} />
                         <SummaryStrategyPortfolio portfolio={summaryData.result.shareWeekUltimateSmoother} />
                         <SummaryStrategyPortfolio portfolio={summaryData.result.etfWeekUltimateSmoother} />
+                        <SummaryStrategyPortfolio portfolio={summaryData.result.futureWeekUltimateSmoother} />
                     </div> 
                     <div>
                         <SummaryBalancePortfolio portfolio={summaryData.result.share} />
