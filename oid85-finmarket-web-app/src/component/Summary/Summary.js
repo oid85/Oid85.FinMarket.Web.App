@@ -26,7 +26,6 @@ export const Summary = () => {
             ? <Loader/>
             :
             <div className='summary-container'>
-                <div>Свободные денежные средства</div>
                 <div className='horizontal-container'>
                 {
                     summaryData.result.summaryMoneyPortfolios.map((summaryMoneyPortfolio) => (
