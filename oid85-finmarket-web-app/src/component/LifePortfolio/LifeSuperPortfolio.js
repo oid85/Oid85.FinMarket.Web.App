@@ -45,15 +45,11 @@ export const LifeSuperPortfolio = () => {
                         <LifePortfolioYieldMetric title={"День"} text={"День"} yieldRub={portfolioData.result.moneyStatistics.dayYield} yieldPercent={portfolioData.result.moneyStatistics.dayYieldPercent} />
                     </div>                              
                 </div>                
-                <div className='horizontal-container'>
-                    <div className='life-portfolio-container'>
-                        <LifePortfolioEquityDiagram series={portfolioData.result.moneyStatistics.equitySeries}/>
-                        <LifePortfolioEquityDiagram series={portfolioData.result.etfBalanceMoneyStatistics.equitySeries}/>                        
-                    </div>            
-                    <div className='life-portfolio-container'>
+                <div>
+                    <LifePortfolioEquityDiagram series={portfolioData.result.moneyStatistics.equitySeries}/>
                     <LifePortfolioEquityDiagram series={portfolioData.result.shareBondBalanceMoneyStatistics.equitySeries}/>
-                        <LifePortfolioEquityDiagram series={portfolioData.result.algoBalanceMoneyStatistics.equitySeries}/>
-                    </div>                             
+                    <LifePortfolioEquityDiagram series={portfolioData.result.etfBalanceMoneyStatistics.equitySeries}/> 
+                    <LifePortfolioEquityDiagram series={portfolioData.result.algoBalanceMoneyStatistics.equitySeries}/>                            
                 </div>                      
                 <div>
                     <LifeSuperPortfolioTable title={"Акции и облигации"} portfolios={portfolioData.result.shareBondBalancePortfolios}/>
