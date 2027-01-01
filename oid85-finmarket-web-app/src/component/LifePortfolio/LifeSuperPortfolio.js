@@ -48,17 +48,17 @@ export const LifeSuperPortfolio = () => {
                 <div className='horizontal-container'>
                     <div className='life-portfolio-container'>
                         <LifePortfolioEquityDiagram series={portfolioData.result.moneyStatistics.equitySeries}/>
-                        <LifePortfolioEquityDiagram series={portfolioData.result.moneyStatistics.equitySeries}/>
+                        <LifePortfolioEquityDiagram series={portfolioData.result.etfBalanceMoneyStatistics.equitySeries}/>                        
                     </div>            
                     <div className='life-portfolio-container'>
-                        <LifePortfolioEquityDiagram series={portfolioData.result.moneyStatistics.equitySeries}/>
-                        <LifePortfolioEquityDiagram series={portfolioData.result.moneyStatistics.equitySeries}/>
+                    <LifePortfolioEquityDiagram series={portfolioData.result.shareBondBalanceMoneyStatistics.equitySeries}/>
+                        <LifePortfolioEquityDiagram series={portfolioData.result.algoBalanceMoneyStatistics.equitySeries}/>
                     </div>                             
                 </div>                      
                 <div>
                     <LifeSuperPortfolioTable title={"Акции и облигации"} portfolios={portfolioData.result.shareBondBalancePortfolios}/>
                     <LifeSuperPortfolioTable title={"ETF"} portfolios={portfolioData.result.etfBalancePortfolios}/>
-                    <LifeSuperPortfolioTable title={"Алго"} portfolios={portfolioData.result.algoPortfolios}/>                    
+                    <LifeSuperPortfolioTable title={"Алго"} portfolios={portfolioData.result.algoBalancePortfolios}/>                    
                 </div>
             </div>
         }
