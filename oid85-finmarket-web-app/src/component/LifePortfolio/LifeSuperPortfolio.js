@@ -57,9 +57,9 @@ export const LifeSuperPortfolio = () => {
                 </div>                      
                 <div>
                     <LifeSuperPortfolioTable title={"Состав"} portfolios={portfolioData.result.portfolios}/>
-                    <LifeSuperPortfolioTable title={"Состав"} portfolios={portfolioData.result.portfolios}/>
-                    <LifeSuperPortfolioTable title={"Состав"} portfolios={portfolioData.result.portfolios}/>
-                    <LifeSuperPortfolioTable title={"Состав"} portfolios={portfolioData.result.portfolios}/>
+                    <LifeSuperPortfolioTable title={"Акции и облигации"} portfolios={portfolioData.result.shareBondBalancePortfolios}/>
+                    <LifeSuperPortfolioTable title={"ETF"} portfolios={portfolioData.result.etfBalancePortfolios}/>
+                    <LifeSuperPortfolioTable title={"Алго"} portfolios={portfolioData.result.algoPortfolios}/>                    
                 </div>
             </div>
         }
