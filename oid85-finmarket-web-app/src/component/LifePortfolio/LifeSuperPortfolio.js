@@ -46,15 +46,21 @@ export const LifeSuperPortfolio = () => {
                     </div>                              
                 </div>                
                 <div>
-                    <LifePortfolioEquityDiagram series={portfolioData.result.moneyStatistics.equitySeries}/>
-                    <LifePortfolioEquityDiagram series={portfolioData.result.shareBondBalanceMoneyStatistics.equitySeries}/>
-                    <LifePortfolioEquityDiagram series={portfolioData.result.etfBalanceMoneyStatistics.equitySeries}/> 
-                    <LifePortfolioEquityDiagram series={portfolioData.result.algoBalanceMoneyStatistics.equitySeries}/>                            
-                </div>                      
-                <div>
-                    <LifeSuperPortfolioTable title={"Акции и облигации"} portfolios={portfolioData.result.shareBondBalancePortfolios}/>
-                    <LifeSuperPortfolioTable title={"ETF"} portfolios={portfolioData.result.etfBalancePortfolios}/>
-                    <LifeSuperPortfolioTable title={"Алго"} portfolios={portfolioData.result.algoBalancePortfolios}/>                    
+                    <div className='horizontal-container'>
+                        <LifePortfolioEquityDiagram series={portfolioData.result.moneyStatistics.equitySeries}/>
+                    </div>    
+                    <div className='horizontal-container'>
+                        <LifePortfolioEquityDiagram series={portfolioData.result.shareBondBalanceMoneyStatistics.equitySeries}/>
+                        <LifeSuperPortfolioTable title={"Акции и облигации"} portfolios={portfolioData.result.shareBondBalancePortfolios}/>
+                    </div>   
+                    <div className='horizontal-container'>
+                        <LifePortfolioEquityDiagram series={portfolioData.result.etfBalanceMoneyStatistics.equitySeries}/> 
+                        <LifeSuperPortfolioTable title={"ETF"} portfolios={portfolioData.result.etfBalancePortfolios}/>
+                    </div>   
+                    <div className='horizontal-container'>
+                        <LifePortfolioEquityDiagram series={portfolioData.result.algoBalanceMoneyStatistics.equitySeries}/> 
+                        <LifeSuperPortfolioTable title={"Алго"} portfolios={portfolioData.result.algoBalancePortfolios}/>             
+                    </div>
                 </div>
             </div>
         }
