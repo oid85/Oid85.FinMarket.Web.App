@@ -29,8 +29,8 @@ export const Workspace = () => {
 					<Tab title='Тренд. след.'>Тренд. след.</Tab>                    
                     <Tab title='Фундаментал'>Фундаментал</Tab>                                                            
                     <Tab title='Бектест портфеля'>Бэктест</Tab>
-                    <Tab title='Алго'>Алго</Tab>
-                    <Tab title='Статистический арбитраж'>Стат. арбитраж</Tab>
+                    <Tab hidden title='Алго'>Алго</Tab>
+                    <Tab hidden title='Статистический арбитраж'>Стат. арбитраж</Tab>
                     <Tab title='Макро'>Макро</Tab>
                 </TabList>
                 <TabPanel>
@@ -54,10 +54,10 @@ export const Workspace = () => {
                 <TabPanel>
                     <PortfolioBacktestScreen />
                 </TabPanel>          
-                <TabPanel>
+                <TabPanel hidden>
                     <AlgoScreen />
                 </TabPanel>   
-                <TabPanel>
+                <TabPanel hidden>
                     <StatArbitrageScreen />
                 </TabPanel>  
                 <TabPanel>

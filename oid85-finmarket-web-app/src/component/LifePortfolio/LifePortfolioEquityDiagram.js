@@ -8,8 +8,8 @@ export const LifePortfolioEquityDiagram = ({series}) => {
             <div className='momentum-diagram'>
             <ComposedChart                                    
                 data={series}
-                height={450}
-                width={1600}
+                height={370}
+                width={900}
             >
                 <CartesianGrid />       
                 <XAxis dataKey="date" type="category" allowDuplicatedCategory={false} />                

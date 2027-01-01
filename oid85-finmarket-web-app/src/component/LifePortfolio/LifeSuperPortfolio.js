@@ -34,7 +34,6 @@ export const LifeSuperPortfolio = () => {
             ? <Loader/>
             :
             <div className='life-portfolio-container'>
-                <div>Статистика по доходности</div>
                 <div>
                     <div className='horizontal-container'>
                         <LifePortfolioTotalSum title={"Сумма портфеля"} text={"Сумма портфеля"} value={portfolioData.result.totalSum} eunit={"руб."} />
@@ -44,12 +43,16 @@ export const LifeSuperPortfolio = () => {
                         <LifePortfolioYieldMetric title={"Неделя"} text={"Неделя"} yieldRub={portfolioData.result.moneyStatistics.weekYield} yieldPercent={portfolioData.result.moneyStatistics.weekYieldPercent} />
                         <LifePortfolioYieldMetric title={"День"} text={"День"} yieldRub={portfolioData.result.moneyStatistics.dayYield} yieldPercent={portfolioData.result.moneyStatistics.dayYieldPercent} />
                     </div>                              
-                </div>
-                <div>Капитал</div>
+                </div>                
                 <div className='horizontal-container'>
                     <div className='life-portfolio-container'>
                         <LifePortfolioEquityDiagram series={portfolioData.result.moneyStatistics.equitySeries}/>
-                    </div>               
+                        <LifePortfolioEquityDiagram series={portfolioData.result.moneyStatistics.equitySeries}/>
+                    </div>            
+                    <div className='life-portfolio-container'>
+                        <LifePortfolioEquityDiagram series={portfolioData.result.moneyStatistics.equitySeries}/>
+                        <LifePortfolioEquityDiagram series={portfolioData.result.moneyStatistics.equitySeries}/>
+                    </div>                             
                 </div>                      
                 <div>Состав</div>
                 <div className='horizontal-container'>

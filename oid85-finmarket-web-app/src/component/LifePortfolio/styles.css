@@ -24,12 +24,10 @@
 
 .life-portfolio-total-sum {    
     padding: 1px;
-    font-size: 22px; 
 }
 
 .life-portfolio-money {    
     padding: 1px;
-    font-size: 22px; 
 }
 
 .life-portfolio-container {     
@@ -171,7 +169,7 @@
 }
 
 .life-portfolio-metric-value {     
-    font-size: 24px; 
+    font-size: 14px; 
 }
 
 .life-portfolio-total-sum-container {     
@@ -184,7 +182,7 @@
 }
 
 .life-portfolio-total-sum-value {     
-    font-size: 24px; 
+    font-size: 14px; 
 }
 
 .life-portfolio-diagram {     
