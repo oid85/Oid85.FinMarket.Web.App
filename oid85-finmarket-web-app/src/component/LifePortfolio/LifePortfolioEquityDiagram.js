@@ -9,12 +9,10 @@ export const LifePortfolioEquityDiagram = ({series}) => {
             <ComposedChart                                    
                 data={series}
                 height={185}
-                width={700}
-            >
-                <CartesianGrid />       
+                width={900}
+            >   
                 <XAxis dataKey="date" type="category" allowDuplicatedCategory={false} />                
                 <YAxis domain={['auto', 'auto']}/>
-                <Legend />
                 {series.map(s => (
                     <Bar 
                         dataKey="value" 

@@ -21,7 +21,6 @@ export const LifeSuperPortfolioTable = ({title, portfolios}) => {
                 <div>{title}</div>
                 <div className='horizontal-container'>
                     <div className='life-portfolio-border-style life-portfolio-number'>№</div>                    
-                    <div className='life-portfolio-border-style life-portfolio-broker-name'>Брокер</div>
                     <div className='life-portfolio-border-style life-portfolio-description'>Описание</div>
                     <div className='life-portfolio-border-style life-portfolio-weight'>Вес</div>
                     <div className='life-portfolio-border-style life-portfolio-percent'>Доля (расч.), %</div>    
@@ -35,7 +34,6 @@ export const LifeSuperPortfolioTable = ({title, portfolios}) => {
                     portfolios.map((portfolio) => (
                         <div className='horizontal-container'>
                             <div className='life-portfolio-border-style life-portfolio-number' style={{backgroundColor: portfolio.colorFill}}>{portfolio.number}</div>
-                            <div className='life-portfolio-border-style life-portfolio-broker-name' style={{backgroundColor: portfolio.colorFill}}>{portfolio.brokerName}</div>
                             <div className='life-portfolio-border-style life-portfolio-description' style={{backgroundColor: portfolio.colorFill}}>{portfolio.description}</div>
                             <div 
                                 className='life-portfolio-border-style life-portfolio-weight' 

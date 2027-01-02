@@ -59,7 +59,7 @@ export const LifeSuperPortfolio = () => {
                     </div>   
                     <div className='horizontal-container'>
                         <LifePortfolioEquityDiagram series={portfolioData.result.algoBalanceMoneyStatistics.equitySeries}/> 
-                        <LifeSuperPortfolioTable title={"Алго"} portfolios={portfolioData.result.algoBalancePortfolios}/>             
+                        <LifeSuperPortfolioTable title={"Алгоритмы"} portfolios={portfolioData.result.algoBalancePortfolios}/>             
                     </div>
                 </div>
             </div>
