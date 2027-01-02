@@ -39,7 +39,7 @@ export const CompareSma = () => {
                                 {
                                     dataItem.moreItems.map((moreItem) => (
                                         <div 
-                                            title={`${moreItem.date}, ${moreItem.ticker}`}
+                                            title={`${moreItem.date}, ${moreItem.ticker}, выше SMA 200`}
                                             className='compare-sma-ticker-cell compare-sma-border-style' 
                                             style={{backgroundColor: moreItem.colorFill}}>
                                             <div className='horizontal-container'>
@@ -60,7 +60,7 @@ export const CompareSma = () => {
                                 {
                                     dataItem.lessItems.map((lessItem) => (
                                         <div 
-                                            title={`${lessItem.date}, ${lessItem.ticker}`}
+                                            title={`${lessItem.date}, ${lessItem.ticker}, ниже SMA 200`}
                                             className='compare-sma-ticker-cell compare-sma-border-style' 
                                             style={{backgroundColor: lessItem.colorFill}}>
                                             <div className='horizontal-container'>

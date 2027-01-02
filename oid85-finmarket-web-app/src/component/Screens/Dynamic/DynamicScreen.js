@@ -18,7 +18,7 @@ export const DynamicScreen = () => {
             <Tabs>
                 <TabList>
                     <Tab title='Сравнение с индексом'>Сравнение с индексом</Tab>
-					<Tab title='Сравнение с SMA200'>Сравнение с SMA200</Tab>
+					<Tab title='Сравнение с SMA 200'>Сравнение с SMA 200</Tab>
                     <Tab title='Динамика по дням'>Динамика по дням</Tab>
                     <Tab title='Динамика по неделям'>Динамика по неделям</Tab>                    
                 </TabList>
